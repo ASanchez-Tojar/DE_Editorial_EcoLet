@@ -8,7 +8,7 @@
 
 **Category:** Project
 
-**Code License:** [MIT](https://github.com/ASanchez-Tojar/data_editor_FAIR_assessments/tree/main?tab=MIT-1-ov-file)
+**Code License:** [MIT](https://github.com/ASanchez-Tojar/DE_Editorial_EcoLet/tree/main?tab=License-1-ov-file)
 
 **Data License:** [CC BY 4.0](https://github.com/ASanchez-Tojar/code-sharing_policies_matter/blob/main/data/data_LICENSE.txt)
 
