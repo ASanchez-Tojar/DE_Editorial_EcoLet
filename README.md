@@ -10,7 +10,7 @@
 
 **Code License:** [MIT](https://github.com/ASanchez-Tojar/DE_Editorial_EcoLet/tree/main?tab=License-1-ov-file)
 
-**Data License:** [CC BY 4.0](https://github.com/ASanchez-Tojar/code-sharing_policies_matter/blob/main/data/data_LICENSE.txt)
+**Data License:** [CC BY 4.0](https://github.com/ASanchez-Tojar/DE_Editorial_EcoLet/blob/main/data/data_LICENCE.txt)
 
 **Description:** This repository contains the data, code and other materials used in the following study:
 
