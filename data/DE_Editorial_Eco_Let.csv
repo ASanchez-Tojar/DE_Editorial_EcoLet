@@ -1,0 +1,647 @@
+Manuscript_ID_global,Manuscript_DOI,Year_of_submission,Timestamp_conc,Participant_name_conc,Data_dictionary_presence,Data_dictionary_comments_conc,Code_instructions_presence,Code_instructions_comments_conc,Data_sharing,Code_sharing,Data_and_code_sharing,Manuscript_Type,Data_Editor
+ELE-00014-2023,https://doi.org/10.1111/ele.14187,2023,27/01/2026 14:17:48; 05/02/2026 11:14:06,Edward Ivimey-Cook; Arthur Rodrigues,No,Only includes brief description of files,Yes,Tells you what each code file contains and what it produces.,Yes,Yes,Yes,Letter,No
+ELE-00015-2023,https://doi.org/10.1111/ele.14235,2023,06/02/2026 18:21:53; 16/02/2026 05:23:11,Tamara Hartke; Owen Forbes,Yes,concise description of each variable including units or categories/encodings; Data dictionary provided in separate metadata csv,Yes,ReadMe describes scripts and dependencies between them.; Instructions provided in README and at top of code files,Yes,Yes,Yes,Letter,No
+ELE-00019-2024,https://doi.org/10.1111/ele.14473,2024,03/02/2026 06:05:57; 13/02/2026 13:30:00,Nicholas Moran; Alfredo Sanchez-Tojar,No,,No,,Yes,Yes,Yes,Letter,Yes
+ELE-00032-2023,https://doi.org/10.1111/ele.14278,2023,06/02/2026 15:37:57; 18/02/2026 15:08:15,Tamara Hartke; Alfredo Sanchez-Tojar,Yes,"List of variable (column) names, descriptions of the variable including units of measurement or possible categories can be found in the ReadMe. A separate file, ""Community_Metadata.xlsx"", also indicates the  type of variable for each (continuous, fixed character, etc.). One description in the Excel file seems to refer to another variable that does not exist in the dataset or dictionary; this description is formulated more clearly in the ReadMe.; Yes, the metadata contains a description of each variable.",Yes,"Describes data and file structure, including order in which files must be run. Version numbers of R, python, and necessary packages are not included, but the version of RStudio the authors used is noted on Dryad and Zenodo.; THE README explains each code and how to run it.",Yes,Yes,Yes,Letter,No
+ELE-00039-2024,https://doi.org/10.1111/ele.14424,2024,05/02/2026 11:40:31; 07/02/2026 19:51:24,Arthur Rodrigues; Morenikeji Deborah Akinlotan,Yes,Description of the variaable in each dataset is given in the repository description text,No,,Yes,Yes,Yes,Letter,No
+ELE-00041-2024,https://doi.org/10.1111/ele.14409,2024,03/02/2026 08:18:38; 06/02/2026 14:42:51,Arthur Rodrigues; Tamara Hartke,No,They provide a README file inside the data folder which describes briefly each dataset and the variables each dataset contains,Yes,"Repository contents
+
+    Reproduce.qmd. The main file (in Quarto) to reproduce the results of the manuscript. It contains the code to reproduce the figures of the manuscript.
+    Reproduce.html. The html file provides an easy-to-read version of the main file.
+    LV_multi_functions.py and numerical_NFD.py. Companion python file to Reproduce.qmd. It contains the functions to compute niche and fitness differences in Lotka-Volterra dynamics.
+    Data directory. Contains the empirical data used in the manuscript. This data are from Sauve & Barraquand 2020.",Yes,Yes,Yes,Letter,Yes
+ELE-00066-2024,https://doi.org/10.1111/ele.14493,2024,03/02/2026 13:49:26; 15/02/2026 06:41:38,Natalie van Dis; Alfredo Sanchez-Tojar,Yes,"part of the README file; for each data file, all columns are described, but for some variables the unit of measurement is missing; The README contains a description of each file and of each variable.",Yes,"- invader timing markdown.Rmd contains all of the analyses performed for the manuscript, and plots Figures 2 to 4 of the main text and Figures S1 and S3 of the supplement: all of which will save out into a new folder called 'figures' when ran. 
+
+- invad",Yes,Yes,Yes,Letter,Yes
+ELE-00070-2023,https://doi.org/10.1111/ele.14229,2023,04/02/2026 16:29:29; 02/03/2026 04:28:10,Quentin Petitjean; Owen Forbes,Yes,Name and a brief description of variables for each datasets; 3 of the 8 total data files are described with variable definitions in a README file. 5 other have no documentation,Yes,The Readme contains the name and a brief description of each R script and the order the scripts should be run.; Instructions for code order and high level functions provided in Github README,Yes,Yes,Yes,Letter,No
+ELE-00076-2024,https://doi.org/10.1111/ele.14513,2024,06/02/2026 11:02:40; 06/02/2026 13:57:24,Natalie van Dis; Diana Bowler,Yes,"README file contains a table describing each datasheet label and column label including units of measurement; all columns are explained in the README, including units",Yes,"Software versions and system requirements described in the README: ""R code for analyses and figures (run using R version 4.0.4)"" and at the beginning of the shared script: ""# Please note that some of these models may crash when using a Windows machine. They also require considerable memory to run. 
+# We ran models using an Arch Linux machine with at 128 GB of RAM and 12 CPU cores (24 threads)
+# load data available at the dryad ""Data from McQueen et al. Shorebirds are shrinking and shape-shifting"" https://doi.org/10.5061/dryad.1zcrjdg0g""; there isnt a separate README but there is only one script and it looks sufficiently annotated.",Yes,Yes,Yes,Letter,Yes
+ELE-00080-2024,https://doi.org/10.1111/ele.14505,2024,06/02/2026 12:20:07; 09/02/2026 19:35:57,Natalie van Dis; Quentin Petitjean,Yes,README file describes variables for each data file including units of measurement; Name and short description of variables for each dataset (see README.md),Yes,"README file describes for each analysis which scripts to use with which datasets; Name and a short description of each script, and the order the scripts should be run",Yes,Yes,Yes,Letter,Yes
+ELE-00086-2025,https://doi.org/10.1111/ele.70154,2025,02/02/2026 14:16:55; 07/02/2026 16:37:06,Matt Grainger; Morenikeji Deborah Akinlotan,Yes,"Text file with species codes and some explanations of abbreviations in data. And a word file that explains the data files themesleves (e.g.: 	b-Ricker.csv	Represents the intrinsic growth rates of all species (based on Ricker model). The meanings of the variable names, please refer to the “Annotation explanation”); This data dictionary describes files organized into four analytical folders containing community ecology data based on Ricker model parameterizations. The coeff_plot folder includes biomass data, intrinsic growth rates (b-Ricker.csv), intraspecific interaction coefficients (species aii.csv), and interspecific interaction coefficients (species interactions.csv and coefficients.csv). The omega folder contains feasibility domain size metrics (omega values) for individual communities (Stability_(2-10).csv), combined omega values (combined_omega_file.csv), and mean omega values aggregated by community richness and species status (mean_omega.csv). The asymmetry_index folder includes asymmetry indices for all possible communities (asym_index.csv), species exclusion probabilities (combined_file_prob.csv), and mean asymmetry indices by richness and status (Mean_asym_index.csv). The exclusion_prob folder provides species interaction coefficients, growth rates, exclusion probabilities across richness levels ((3_10)_prob_exclusion_test and combined_file_prob.csv), and maximum exclusion probabilities comparing native and non-native species (df5.an.csv).",No,Comment in the R_code.R file gives a limited explanation of the order to run the code and the logic in that,Yes,Yes,Yes,Letter,No
+ELE-00090-2023,https://doi.org/10.1111/ele.14245,2023,18/01/2026 11:07:14; 03/02/2026 16:32:13,Sylvain Schmitt; Erola Fenollosa,No,Data are described briefly in README_Siqueira_etal_coral_association_Zenodo.txt with their global origin and content,Yes,"Detailed description is found in a Readme file, explaining what each script is doing, and also some general aspects when running the files, including for example if a High Performance Computing environment was used. Each script is connected to the figure or analysis it does.
+""
+** Notes:
+* All RevBayes scripts require setting the working directory where the RevBayes folder is saved.
+* All R package versions are provided within the respective scripts, but can also be recovered within the 'renv.lock' file called in the R project file 'Siqueira_etal_Code_and_Data.Rproj'.
+* The R scripts were written in R version 4.1.2 using a MacOS 13.3.1.
+* The RevBayes analyses were performed using version 1.1.1 of the software.
+* The RevBayes analyses were run on the High Performance Computing (HPC) environment at James Cook University.
+""",Yes,Yes,Yes,Letter,Yes
+ELE-00090-2024,https://doi.org/10.1111/ele.14521,2024,01/02/2026 05:33:10; 11/02/2026 04:54:01,Camille Piponiot; Owen Forbes,Yes,"Each data table is described in the README file, with all columns defined, including units.; detailed data dictionary in README",Yes,"To ensure smooth operation users should first verify that their R version is concurrent with R Version 4.4.1. Prior to running code we advise running the script titled ""SeasonalFD_PackagSetup.R"" to restore the R package library for this analysis. After libraries are installed the scripts listed below can be executed.; Instructions in README and at top of each code file",Yes,Yes,Yes,Letter,Yes
+ELE-00097-2024,https://doi.org/10.1111/ele.14416,2024,06/02/2026 14:13:17; 19/02/2026 14:25:17,Diana Bowler; Alfredo Sanchez-Tojar,Yes,Readme explains all columns and units; The README describes each dataset and the variables within. Looks pretty complete.,No,"there is a brief description of the scripts, but it could be better organised. The scripts arent very well anotated either.; The README only names the 4 scripts, but does not provide a description or instructions on how to run them. The README is generally complete, but the answer to whether instructions are provided is more of a No than a Yes",Yes,Yes,Yes,Letter,No
+ELE-00101-2024,https://doi.org/10.1111/ele.14406,2024,18/01/2026 01:09:08; 19/02/2026 07:00:52,Tad Dallas; Alfredo Sanchez-Tojar,No,,Yes,"The files have numbers preceding them, implying an order, but it is never specified in the rtf README.; The README contains descriptions of each script",Yes,Yes,Yes,Letter,Yes
+ELE-00101-2025,https://doi.org/10.1111/ele.70103,2025,03/02/2026 23:24:51; 16/02/2026 05:15:24,Nicholas Moran; Owen Forbes,Yes,"Metadata.xlsx list variable names with a very brief description of each, with units given for some variables where relevant.; Data dictionary file provided with variable definitions",Yes,"Blurb provided at the start of each code script, descibing what is does and what part of the analysis it conducts. In-line annotations are also provided.
+
+For example:
+# This file shows the main analyses for the study of ""Consumers Modulate Effects of Plant 
+# Diversity on Community Stability"". The code programmed the results for main data, e.g.,
+# 15-year interval (2009-2023), while the code and results for the subset data including 
+# both 5-year (2009-2013) and 10 year (2009-2018) intervals are provided in the 
+# Sensitivity_analysis .R file.; Instructions / purpose of each script defined at top of each R file",Yes,Yes,Yes,Letter,No
+ELE-00107-2024,https://doi.org/10.1111/ele.14502,2024,18/01/2026 02:09:51; 02/02/2026 14:06:17,Tad Dallas; Matt Grainger,Yes,detailed EML/XML metadata on the data repository,No,,Yes,Yes,Yes,Letter,Yes
+ELE-00109-2023,https://doi.org/10.1111/ele.14295,2023,21/01/2026 21:05:10; 03/03/2026 03:46:54,Kari Norman; Owen Forbes,NA,No data associated (simulation study),Yes,"Original simulations were done in Julia version 1.6.1. Code was last tested in Julia version 1.8. 
+
+Especially in more complex setups (i.e. nested food webs), simulations can take very long. Therfore, output is saved regularly, allowing that simulations can be interrupted and started again later. Code was designed to run on a cluster with multiple simulations running in parallel.
+
+The general workflow:
+1) If necessary, install required packages using 0_package_install.jl.
+2) Create parameter sets for simulations using 2_create_parameters.jl.
+3) Simulate food web dynamics using 3_ODEsimulate.jl. This can be done directly, specifying for which parameter set simulations should be done when defining args (line 48). An example SLURM-script is provided (submit.sh) when using a cluster.
+4) Extract data from saved simulation output using 4_extract.jl.
+5) Data is processed in R using datahandling.R. Figures need to be finalized using other programs (e.g. inkscape, gimp, powerpoint, ...)
+
+For further details, see comments in code, check out the paper, or contact me.; Instructions available in README",NA,Yes,NA,Letter,Yes
+ELE-00111-2024,https://doi.org/10.1111/ele.14535,2024,03/02/2026 15:07:56; 07/02/2026 13:48:33,Erola Fenollosa; Morenikeji Deborah Akinlotan,No,,Yes,"Getting started
+Sequentially run the R scripts below in order to replicate all results from the main study.
+1-predict.R
+2-plot.R
+3-plot_abundances.R
+4-cross_validate.R
+5-plot-cross-validate.R
+
+Changing parameters
+To change run parameters (e.g. CORES), see src/config.R. The default parameters for the first script will generate multiple gigabytes of outputs which are used to run the second script. Note that to run the first script with CORES=20 requires >100 gigabytes of available memory due to the memory use required for some of the larger datasets.",Yes,Yes,Yes,Letter,No
+ELE-00121-2024,https://doi.org/10.1111/ele.14485,2024,18/01/2026 01:42:26; 06/02/2026 18:10:30,Tad Dallas; Tamara Hartke,Yes,"""READ ME.txt"" has each column of the two csv files described (some with units and some without); the ReadMe describes each variable, but many encodings are not described and measurement units (e.g. mass)  are missing.",No,,Yes,Yes,Yes,Letter,Yes
+ELE-00129-2025,https://doi.org/10.1111/ele.70210,2025,22/01/2026 22:12:57; 06/02/2026 12:12:41,Greg Albery; Natalie van Dis,No,,No,,Yes,Yes,Yes,Letter,Yes
+ELE-00133-2023,https://doi.org/10.1111/ele.14280,2023,21/01/2026 20:46:50; 27/01/2026 14:43:57,Kari Norman; Edward Ivimey-Cook,Yes,README includes descriptions of variables in included data.; Description of the data,NA,,Yes,No,No,Letter,No
+ELE-00152-2023,https://doi.org/10.1111/ele.14246,2023,01/02/2026 05:44:38; 03/02/2026 23:49:01,Camille Piponiot; Nicholas Moran,Yes,"Complete definition of column names; Only for isotope data, provides the details of the abbreviations using the the isotope data file.",NA,,Yes,No,No,Letter,No
+ELE-00185-2023,https://doi.org/10.1111/ele.14207,2023,21/01/2026 20:04:50; 03/02/2026 22:59:23,Kari Norman; Nicholas Moran,No,,No,,Yes,Yes,Yes,Letter,Yes
+ELE-00187-2024,https://doi.org/10.1111/ele.14486,2024,18/01/2026 10:53:06; 06/02/2026 16:53:01; 15/02/2026 06:51:26,Sylvain Schmitt; Tamara Hartke; Alfredo Sanchez-Tojar,No,https://github.com/ruthrivkin/Polarbear-maladaptation/blob/main/README.md,No,https://github.com/ruthrivkin/Polarbear-maladaptation/blob/main/README.md,Yes,Yes,Yes,Letter,Yes
+ELE-00191-2023,https://doi.org/10.1111/ele.14352,2023,03/02/2026 05:24:35; 06/02/2026 15:51:42,Nicholas Moran; Tamara Hartke,Yes,"Excel file along with data called ""Johnson_EcologyLetters_Metadata.xlsx""; Excel table listing the name of the data frame, column (variable) names, and description of each variable, including measurement units, possible values of categorical variables, and key to coded variables.",No,,Yes,Yes,Yes,Letter,Yes
+ELE-00213-2024,https://doi.org/10.1111/ele.14499,2024,18/01/2026 10:48:52; 21/01/2026 20:56:10,Sylvain Schmitt; Kari Norman,Yes,https://datadryad.org/downloads/file_stream/3377883; Description of data variables included in README.,NA,,Yes,No,No,Letter,Yes
+ELE-00214-2024,https://doi.org/10.1111/ele.14454,2024,21/01/2026 22:11:34; 02/03/2026 05:15:39,Kari Norman; Owen Forbes,No,,Yes,"Reproduce manuscript analyses and figures by running ```source_ms.R```. All analyses use R, R Studio and Stan.
+
+Run below to install required R packages:
+
+```pacman::p_load(tidyverse, readxl, janitor, cowplot, vegan, betapart, brms, rethinking, mgcv, gratia, install=TRUE)```",Yes,Yes,Yes,Letter,No
+ELE-00238-2023,https://doi.org/10.1111/ele.14275,2023,20/01/2026 17:50:52; 02/03/2026 16:23:09,Kari Norman; Christoph Scherber,Yes,A sheet in the data excel file includes descriptions of variables found in datasets in other sheets.; A rudimentary file describing the Excel sheet structure is provided,NA,,Yes,No,No,Letter,Yes
+ELE-00245-2023,https://doi.org/10.1111/ele.14310,2023,11/02/2026 03:33:34; 02/03/2026 22:17:09,Owen Forbes; Christoph Scherber,Yes,"Detailed data dictionary provided in separate README file specific to data directory; Exact description of all datasets, files and units of measurement, including very good descriptions",Yes,Code description + instructions provided in dedicated code README file; Code is well annotated and the user is guided towards which scripts to run for which code sections,Yes,Yes,Yes,Letter,Yes
+ELE-00251-2025,https://doi.org/10.1111/ele.70121,2025,01/02/2026 10:36:29; 05/02/2026 12:11:29,Camille Piponiot; Arthur Rodrigues,Yes,"Data dictionary is provided in the first sheet of each excel file.; They provide description for variables in .csv files, but not in the .xlsx",Yes,Very brief description on how to use the code to reproduce the analysis.,Yes,Yes,Yes,Letter,No
+ELE-00266-2023,https://doi.org/10.1111/ele.14261,2023,17/01/2026 23:51:48; 18/01/2026 01:20:40,Pietro D'Amelio; Tad Dallas,Yes,Description of the data and file structure.  Description of each column for each file. Well detailed.; Column and dataset descriptors for all 27 different csv/tsv files present in a README txt file.,Yes,This is an R markdown file that will use the datasets attached to this project. It will reproduce all the analysis (in the order it appears in the methods of this manuscript).,Yes,Yes,Yes,Letter,Yes
+ELE-00270-2025,https://doi.org/10.1111/ele.70225,2025,02/02/2026 11:12:26; 13/02/2026 09:57:49,Arthur Rodrigues; Erola Fenollosa,Yes,"One of the data files (General_database.csv) has a README which hava a short description of the variable and the unit of measurements. Categorical variables have the acronyms described.; There is a data dictionary for the file General_database, explainig the content of each variable in the dataset. It is detailed. E.g. ""01 ID: sample identifier (from 1 to 360)""",Yes,"The only instruction is: ""Please make sure to download and extract all files in the same directory."" They also have the scripts in numerical order.; The authors provide the List of data files, specifying the order of use, as well as detailed session info, with information of the package versions. The scripts are also numbered, so it is easy to understand the order of usage.",Yes,Yes,Yes,Letter,Yes
+ELE-00304-2024,https://doi.org/10.1111/ele.14514,2024,22/01/2026 22:20:49; 04/02/2026 13:03:34,Greg Albery; Erola Fenollosa,Yes,"A second sheet in the Excel files provides the description of the variables found in the dataset like this: Variable	Description
+treeID	unique ID of an individual tree
+year	year
+fecund	fecundity (number of fruits produced per tree)
+synch	fruit production synchrony
+volat	volatility of fruit production",No,,Yes,Yes,Yes,Letter,No
+ELE-00335-2024,https://doi.org/10.1111/ele.14527,2024,11/02/2026 03:40:41; 13/02/2026 13:48:02,Owen Forbes; Alfredo Sanchez-Tojar,Yes,Data files described + variables defined in README; Descriptions for the variables provided in the README,Yes,Code files + corresponding steps w/ instructions described in README. Decent in-line commenting too.; Instructions for how to interact with the repository provided in the README,Yes,Yes,Yes,Letter,Yes
+ELE-00342-2024,https://doi.org/10.1111/ele.14478,2024,25/01/2026 21:25:00; 02/02/2026 16:49:14,Diana Bowler; Jerome Gippet,Yes,"Description of files, and for data tables, of columns meaning",Yes,"the REAME is comprehensive with statements on all scripts and their order of running; ## Usage
+
+Some of these steps can be skipped once data is downloaded/organized, but to perform the full analysis for the first time, use the scripts in this order:
+
+1. First use `inat_phenology_download.R` to download all of the iNaturalist observations with flowering status annotated (this script sources `get_inat.R`);
+2. Then use `PRISM_data-management.R` to download spatially interpolated weather data at 4km resolution and process it into quarterly aggregates, then into the composite ;
+3. Then, use `inat_phenology_data-management.R` to match iNat observations to weather results for the years leading up to each observation;
+4. Finally, use `phenology_modeling.R` to builds a BART model predicting flowering status with weather data, which are stored in `output/flowering_obs_climate_normed.csv`; and use `phenology_prediction.R` with the resulting model to predict what flowering was like in years when we have weather data but no iNaturalist observations.
+5. Analysis of the predicted/hindcast flowering is conducted with code in `historic_flowering_analysis.R` and compared to independent validation records in `valdiation_records_analysis.R`",Yes,Yes,Yes,Letter,Yes
+ELE-00352-2023,https://doi.org/10.1111/ele.14411,2023,03/02/2026 07:30:25; 04/02/2026 13:36:21,Arthur Rodrigues; Natalie van Dis,Yes,In the README they provde a description of all columns in each dataset.; Every data file is described in detail in the repo README including description of each variable and their units/coding,Yes,"Although the code files are not present in the repository, the authors provide description on how to use their code, as follows:
+
+Set up
+
+    The HMSC_model.R, weed_genus_redundancy_all.csv, and agricultural_intensity.csv should be used with one another to produce statistical analysis to investigate the impact of the agricultural intensity and landscape simplification on the functional redundancy in seed predation. Specifically, produce statistical analysis and visualisation of the relative proportion of variance in predation redundancy across 65 weed genera attributed to the aspects of agricultural intensity and landscape simplification, the heatmaps of the effects of agricultural intensity and landscape simplification on the functional redundancy in predation of 65 weed genera, and visualisation of the variation in the sum of redundancy of predation for each aspect of agricultural intensity and landscape simplification.
+    The pred.cards.csv, the weed_genus_redundancy_all.csv, and the Poa_model.R should be used together to produce statistical analysis and visualisation of the relationship between spatial variability of Poa annua predation estimates on seed cards and functional redundancy of Poa genus predation.
+
+Recommended set software tools: Rstudio version 4.1.3; The repo README details which data and code files are used together to produce which statistical analysis from the manuscript",Yes,Yes,Yes,Letter,Yes
+ELE-00358-2024,https://doi.org/10.1111/ele.70056,2024,21/01/2026 00:04:50; 15/02/2026 06:35:20,Chuliang Song; Alfredo Sanchez-Tojar,Yes,Clear DAS with DOI. Figshare repository is well-structured.; The README contains a description of each file and of each variable.,Yes,"README.txt and Figure_Replication_Steps.txt included. Good documentation.; The README contains a description of each file, including each code. It does not specifically guide you on how to run each script, order, etc, but it tells you what each code does, so I chose yes.",Yes,Yes,Yes,Letter,Yes
+ELE-00364-2024,https://doi.org/10.1111/ele.14480,2024,02/02/2026 12:41:17; 04/02/2026 00:40:55,Matt Grainger; Nicholas Moran,Yes,"README in the data folders - gives details of variables e.g. ""community_lake.rda – (4,305 lines x 5 columns) – includes the sampling event ID (id_campagne), the species code (species) and the associated biomass (biomass) and length (length) as well as the number of individuals with these attributes (nind).""; README.md within the data folders list the data files, and descripes each of the columns. Units do not appear to be provided.",Yes,In the README in the statistical analysis folder there is some code instructions - it gives details of the order to run scripts eyc,Yes,Yes,Yes,Letter,Yes
+ELE-00367-2023,https://doi.org/10.1111/ele.14273,2023,21/01/2026 20:37:37; 02/03/2026 12:00:21,Kari Norman; Christoph Scherber,Yes,A brief description of the variable names and units,No,The code is well structured but no more instructions are given for the user on what to do with it.,Yes,Yes,Yes,Letter,Yes
+ELE-00369-2023,https://doi.org/10.1111/ele.14308,2023,05/02/2026 10:36:43; 15/02/2026 12:08:18,Arthur Rodrigues; Alfredo Sanchez-Tojar,Yes,In the README file they describe each variable in each dataset.; The README contains variable descriptions,NA,,Yes,No,No,Letter,No
+ELE-00374-2023,https://doi.org/10.1111/ele.14271,2023,18/01/2026 20:08:09; 01/02/2026 05:23:12,Pietro D'Amelio; Camille Piponiot,No,,No,,Yes,Yes,Yes,Letter,No
+ELE-00380-2024,https://doi.org/10.1111/ele.14523,2024,20/01/2026 16:55:17; 01/02/2026 04:58:07,Greg Albery; Camille Piponiot,No,,No,List of scripts and what they do,Yes,Yes,Yes,Letter,No
+ELE-00384-2023,https://doi.org/10.1111/ele.14314,2023,03/02/2026 15:42:41; 04/03/2026 06:52:56,Erola Fenollosa; Christoph Scherber,Yes,"Four Rmd files are provided in the repository, which contain the description of all the variables found in each of the provided datasets.; A set of .Rmd files that are perfect",Yes,"Very good instructions in the code, all runs well",Yes,Yes,Yes,Letter,Yes
+ELE-00388-2023,https://doi.org/10.1111/ele.14288,2023,07/02/2026 20:09:32; 02/03/2026 22:26:10,Morenikeji Deborah Akinlotan; Owen Forbes,No,,No,,Yes,Yes,Yes,Letter,No
+ELE-00397-2024,https://doi.org/10.1111/ele.14496,2024,21/01/2026 00:53:41; 22/01/2026 22:34:59,Chuliang Song; Greg Albery,Yes,Data spread across multiple repositories for different bird species. Each species' genetic data in separate DOI.,Yes,Complex multi-species study with data in multiple locations. Some navigation required to locate all data sources.; Github readme detailing the scripts,Yes,Yes,Yes,Letter,Yes
+ELE-00406-2023,https://doi.org/10.1111/ele.14282,2023,18/01/2026 10:27:10; 24/01/2026 11:02:10; 27/01/2026 10:22:02,Sylvain Schmitt; Diana Bowler; Edward Ivimey-Cook,Yes,"https://github.com/Harvey-Lab-UW/Buonanduci_etal_2023_EcolLett/blob/v1.1.0/README.md; all columns in all files have a description, including units were appropriate; Description of variables",Yes,https://github.com/Harvey-Lab-UW/Buonanduci_etal_2023_EcolLett/blob/v1.1.0/README.md; they mention what each script does and the order matches the order of analysis. They also mention a package that should be installed.; Code simpyul says what it produces and what's in it - not the order.,Yes,Yes,Yes,Letter,Yes
+ELE-00410-2023,https://doi.org/10.1111/ele.14326,2023,21/01/2026 22:23:19; 02/02/2026 22:01:50,Kari Norman; Jerome Gippet,Yes,Descriptions of variables in all included data files.; List of variables with description and unit for each data file.,Yes,"The code is written in R and used version 4.0.5. The data to be imported at the beginning of the script is listed in order of its use for each code section. Sections A and B can be run with any individual season-sex-year files. Section C should be run only with female deer files. Section D should be run only with files labeled ‘breed’ for male and female deer. All exporting of datafiles or figures have been hashed out. The spatial file can be mapped using QGIS.; ## Code/Software
+The code is written in R and used version 4.0.5. The data to be imported at the beginning of the script is listed in order of its use for each code section. Sections A and B can be run with any individual season-sex-year files. Section C should be run only with female deer files. Section D should be run only with files labeled ‘breed’ for male and female deer. All exporting of datafiles or figures have been hashed out. The spatial file can be mapped using QGIS.",Yes,Yes,Yes,Letter,Yes
+ELE-00425-2024,https://doi.org/10.1111/ele.70013,2024,06/02/2026 10:37:07; 07/02/2026 18:31:30,Natalie van Dis; Morenikeji Deborah Akinlotan,NA,,No,"Code/Software
+We provide the R codes for our novel Minharmonic mating function. 
+
+""Code_Mating_Functions"" corresponds to the R code to plot all the mating functions, and the mating efficiency of our minharmonic mating function. 
+
+""Code_Compare_Functions"" corresponds to the R code to compare the three mating functions (i.e. minimum, harmonic mean and minharmonic"") standardized for the same mating efficiency at the balanced sex ratio. 
+
+""Code_Minharmonic_Application"" corresponds to the R code to apply our novel mating function to a case study. We integrated all the information (e.g. value of parameters, matrix) to run the minharmonic mating function on our example on wild boar (Sus scrofa).",NA,Yes,NA,Letter,Yes
+ELE-00440-2023,https://doi.org/10.1111/ele.14321,2023,18/01/2026 00:34:20; 18/01/2026 01:14:21,Pietro D'Amelio; Tad Dallas,NA,article based on simulation,No,,NA,Yes,NA,Letter,No
+ELE-00446-2024,https://doi.org/10.1111/ele.14494,2024,01/02/2026 18:33:03; 03/02/2026 14:47:18,Matt Grainger; Erola Fenollosa,No,"This folder contains code and files needed to complete the data manipulation and analyses in the manuscript titled ""Propagule pressure from historic U.S. plant sales explains establishment but not invasion"" submitted to Ecology Letters.
+
+PropagulePressure_ManuscriptCode.R: R code used to complete data manipulation and analyses.
+
+HPS_records.csv & HPS_taxa.csv: Two CSV files making up the Historical Plant Sales (HPS) Dataset. See https://esajournals.onlinelibrary.wiley.com/doi/full/10.1002/ecy.4106 for more information.
+
+TwentiesRule.csv: Data used to categorize native status in the U.S. by species from Pfadenhauer, W.G. & Bradley, B.A. (2024). Quantifying vulnerability to plant invasion across global ecosystems, BioRxiv [Preprint]. Available from: doi.org/10.1101/2024.02.21.581382.
+
+USGS_RIIS_2023_invasive.csv: Data used to categorize native status in the U.S. by species from Simpson, A., Fuller, P., Faccenda, K., Evenhuis, N., Matsunaga, J. & Bowser, M. (2022) United States Register of Introduced and Invasive Species (US-RIIS) (ver. 2.0, November 2022). Available from: https://data.usgs.gov/datacatalog/data/USGS:62d59ae5d34e87fffb2dda99.
+
+L48_failures_gbifcountsF.csv & L48_failures_gbifcountsF2.csv: Two files used to join corrections of species' status (native, introduced, established, invasive) based on their number of records in GBIF (see methods).
+
+USDA_plants_codes.txt: USDA table of plants present in the U.S., their taxonomic synonyms, and their current status of native (N) or established (I).",No,PropagulePressure_ManuscriptCode.R: R code used to complete data manipulation and analyses.,Yes,Yes,Yes,Letter,No
+ELE-00450-2023,https://doi.org/10.1111/ele.14328,2023,02/02/2026 20:09:50; 03/02/2026 08:35:41,Jerome Gippet; Arthur Rodrigues,Yes,"They briefly describe the datasets and its contents, with description of the columns and its units of measurements",NA,"Usage notes
+The R-scripts lines used the datasets are:
+
+1. To charge data: ele_TDFdata <- readRDS(""~/DOWNLOAD.DIRECTORY/ele_TDFdata.rds"") # Please change the download directory
+
+2. To access traits data: ele_TDFdata$traits.data
+
+3. To access biomass data:  ele_TDFdata$biomass.data",Yes,No,No,Letter,No
+ELE-00490-2023,https://doi.org/10.1111/ele.14366,2023,05/02/2026 06:15:35; 02/03/2026 16:42:11,Owen Forbes; Christoph Scherber,Yes,README includes definitions of all variables in csv's and brief descriptions of analyses in each R script; Each variable for each dataset is explained in a separate line,Yes,"README includes brief descriptions of each R script / what analyses it supports. in line comments are also pretty detailed and good.; The code is nicely annotated and structured. It even says ""this may take a couple of hours"" for calculations that take long",Yes,Yes,Yes,Letter,Yes
+ELE-00493-2023,https://doi.org/10.1111/ele.14315,2023,24/01/2026 11:09:38; 01/02/2026 04:31:04,Diana Bowler; Camille Piponiot,Yes,"variables of all files described with units; The data dictionary is only available in the Dryad repository, where the variables are described table by table, including units.",Yes,description of each script and order of running; The instructions only consist of brief descriptions of each code file without any further information.,Yes,Yes,Yes,Letter,Yes
+ELE-00507-2023,https://doi.org/10.1111/ele.14317,2023,18/01/2026 10:16:21; 03/02/2026 08:46:39,Sylvain Schmitt; Arthur Rodrigues,Yes,"README.md describing files, variables, origin and usage; Data dictionary is clear and describe each column in each dataset provided. It is shared in the  README file associated with the repository.",No,,Yes,Yes,Yes,Letter,No
+ELE-00519-2023,https://doi.org/10.1111/ele.14338,2023,21/01/2026 00:47:16; 03/02/2026 05:48:50,Chuliang Song; Nicholas Moran,Yes,"Clear DOI provided. Repository labeled v1.0.2.; The document ""Metadata file for tree data.docx"" includes general metadata, and a table with Variable, Description, Data type, and Unit for the data files. Similar documentation is also provided for the data files that are outputs of the simulation component of the paper.",Yes,"Repository linked to GitHub with version control.; README.md describes each script in order and their purpose. Each script then includes a block of text at the start describing what the function of the script is, required files, and each step is annotated.",Yes,Yes,Yes,Letter,Yes
+ELE-00526-2024,https://doi.org/10.1111/ele.14516,2024,27/01/2026 10:42:38; 02/02/2026 09:41:04,Edward Ivimey-Cook; Matt Grainger,No,"A README with a very brief description of each folder containing data - eg ""This folder contains data on analysing the relationship between community mycorrhizal index and SESMPD and SESMNTD, as well as variance in phylogenetic diversity between communities in different ecosystem types.""",Yes,Explains what the code does.,Yes,Yes,Yes,Letter,Yes
+ELE-00536-2024,https://doi.org/10.1111/ele.70040,2024,25/01/2026 10:38:59; 04/02/2026 14:03:56,Diana Bowler; Natalie van Dis,Yes,the README contains a clear descrption of the columns of the files; The README file contains a description for each data file and columns in data files,No,the README includes some description but fairly minimal - but I was not able to look inside the scripts due to the massive download size; In the README file it is described which script does what,Yes,Yes,Yes,Letter,Yes
+ELE-00538-2023,https://doi.org/10.1111/ele.14312,2023,20/01/2026 18:17:15; 03/03/2026 11:27:41,Greg Albery; Christoph Scherber,Yes,"There are several .txt readmes; There are five README files, each with lots of details on the data sources",Yes,"Very well documented instructoins for all components; There are five README files, each with lots of details on how to run the code",Yes,Yes,Yes,Letter,Yes
+ELE-00540-2024,https://doi.org/10.1111/ele.14490,2024,11/02/2026 04:10:34; 02/03/2026 03:51:25,Owen Forbes; Owen Forbes,Yes,Overall definition of variables provided in high level README. Detailed variable definitions accompany specific component data files with more specific README files in nested directories.; Good quality data dictionary files accompanying each dataset,Yes,Code instructions provided in README; Good instructions in README,Yes,Yes,Yes,Letter,Yes
+ELE-00546-2024,https://doi.org/10.1111/ele.14530,2024,12/02/2026 06:27:17; 19/02/2026 14:43:06,Chuliang Song; Alfredo Sanchez-Tojar,NA,,Yes,Structure of the code files; The README contains descriptions and instructions.,NA,Yes,NA,Letter,No
+ELE-00557-2023,https://doi.org/10.1111/ele.14318,2023,02/02/2026 22:15:53; 23/02/2026 07:25:53,Jerome Gippet; Alfredo Sanchez-Tojar,No,,No,,Yes,Yes,Yes,Letter,No
+ELE-00563-2023,https://doi.org/10.1111/ele.14379,2023,23/02/2026 11:15:24; 11/03/2026 07:18:19,Alfredo Sanchez-Tojar; Christoph Scherber,Yes,"The metadata file in the data folder provides some information, not sure it is complete and I am not sure how easy would be to understand the data given the lack of details, and the fact that data was posted in 4 different places, and I cannot guarantee it is the same data all over.; A text file with some explanations, but difficult to link to the variable names",Yes,"The README provides an overview of the code, though I am not sure how easy would be to run it given the lack of details and the complexity of the code.; There is an overall .rmd file specifying the specifications of the system used for analysis. Inside the code, explanations are given using comment characters (#)",Yes,Yes,Yes,Letter,Yes
+ELE-00567-2023,https://doi.org/10.1111/ele.14339,2023,02/02/2026 09:56:04; 11/02/2026 04:37:51,Matt Grainger; Owen Forbes,Yes,"Lists the variable names in the data and then a full discription of what the data are - e.g. Soil water content: Soil water content in 10 repeated plots under different N addition amount, Units %; Variables defined per csv in README",Yes,"It is in the READMe - not comprehensive but: ""Code/Software: R\_code.R
+    1\. For describing R code and the software used to run it: This code is used to generate the figure1\, figure2\, figure3\, figure4\, figureS1\-S6\, Drawing data can be read from a file named Aggregated\_data\.csv\. R code were performed using R version 3\.4\.0\. The software packages that need to be loaded before drawing are ""ggplot2""\, ""nnet""\, ""rdacca\.hp""\, ""vegan""\.""; No instruction for running code/generating all figures",Yes,Yes,Yes,Letter,Yes
+ELE-00570-2024,https://doi.org/10.1111/ele.70002,2024,19/02/2026 13:21:44; 02/03/2026 03:32:50,Alfredo Sanchez-Tojar; Owen Forbes,Yes,The README contains descriptions about each dataset and about the variables within. Looks rather complete.; Data dictionary in README,Yes,"The README contains a description about the single script used, and the script looks like well explain within too. Looks rather complete.; Overall function described at top; detailed inline comments provide instructions",Yes,Yes,Yes,Letter,Yes
+ELE-00578-2024,https://doi.org/10.1111/ele.14528,2024,01/02/2026 18:22:41; 03/02/2026 07:42:09,Matt Grainger; Arthur Rodrigues,No,,Yes,"The DEMENTpy code can be found in DEMENTpy directory. Use simulation.sh to submit for loops to SLURM scheduler to submit jobs. Simulations use Python 3.8.0.
+
+The simulation.sh script will submit 3,900 simulations (26 simulations (1 full community + 25 exclusion experments) X 50 microbial community initializations X 3 climate scenarios). Output data from simulations can be found in the zipped directory (simulation-output-20240718.zip) within the released Zenodo Repository.
+
+Code for analysis of simulations can be found in analysisCode directory (Analyses_2024-07-28.R). Analyses use R 4.1.0.",Yes,Yes,Yes,Letter,Yes
+ELE-00581-2024,https://doi.org/10.1111/ele.70091,2024,22/01/2026 22:30:14; 03/03/2026 13:17:06,Greg Albery; Christoph Scherber,Yes,Description of all the variables; An overview of all variables in the datasets,No,Description of what each script does. Same file as the data dictionary,Yes,Yes,Yes,Letter,Yes
+ELE-00598-2024,https://doi.org/10.1111/ele.70079,2024,07/02/2026 20:38:38; 12/02/2026 06:34:11,Morenikeji Deborah Akinlotan; Chuliang Song,Yes,"This data dictionary supplied describes three datasets within bred_dem_synchrony.RData for analyzing great tit breeding demography. The bred_dem_variables dataset contains annual age structure metrics (proportion juveniles, proportion senescent individuals, mean age), population sizes, and aging completeness for populations with at least 20 breeding individuals and 25% aged individuals. The locs dataset provides latitude and longitude coordinates for each population. The pred_variables dataset includes seasonal temperature and precipitation means, winter NAO indices, extreme climatic event counts, mast seeding values, and mean clutch size from the previous breeding season.; # Continent-wide drivers of spatial synchrony in breeding demographic structure across wild great tit populations
+
+[Access this dataset on Dryad](https://doi.org/10.5061/dryad.k0p2ngfgg)
+
+Presented here is the raw data (""bred_dem_synchrony.RData"") and annotated R Script (""Continent-wide drivers of spatial synchrony in breeding demographic structure across wild great tit populations.R"") needed to run analyses for the project ""Continent-wide drivers of spatial synchrony in breeding demographic structure across wild great tit populations"".
+
+
+## Description of the data and file structure
+
+""bred_dem_synchrony.RData"": R-data file needed to run analyses. Descriptions of the three datasets within this file are found in the R script, and also below.
+
+1. ""bred_dem_variables"" = Base data for annual breeding demographic structure variables of great tit populations. Only includes populations with annual population size equal or greater than 20 individuals and where 25% or more of individuals have been aged.
+
+Columns:
+--  year:       year (numeric)
+--  prop.juv:   age-structure measure; proportion of breeding population consisting of subadults (i.e. yearlings) (numeric)
+--  prop.sen:   age-structure measure; proportion of breeding population consisting of senescent individuals (i.e. 3-yo or older; https://doi.org/10.1098/rspb.2009.0457) (numeric)
+--  mean.age:   age-structure measure; mean breeding age (numeric)
+--  prop.aged:  proportion of individuals in breeding population that have been aged (numeric)
+--  pop.size:   number of breeding individuals in the breeding population (numeric)
+--  pop.id:     location code for population (character)
+--  n.aged:     number of individuals in breeding population that have been aged (numeric)
+--  time.id:    time indicator, where 1 is the first year in the data (numeric)
+
+
+2. ""locs"" = Location information
+
+Columns:
+--  pop.id:   location code for population (character)
+--  lat:      latitude in decimal degrees (numeric)
+--  lon:      longitude in decimal degrees (numeric)
+
+3. ""pred_variables"" = Reproductive and environmental predictor variables
+
+Columns:
+--  year:               year (numeric)
+--  pop.id:             location code for population (character)
+--  mean.temp.aut:      mean daily temperature September-November in year prior to breeding (numeric)
+--  mean.temp.spr:      mean daily temperature March-May in year of breeding (numeric)
+--  mean.temp.sum:      mean daily temperature June-August in year prior to breeding (numeric)
+--  mean.temp.win:      mean daily temperature December-February in year prior to/year of breeding (numeric)
+--  mean.precip.aut:    mean daily precipitation sum September-November in year prior to breeding (numeric)
+--  mean.precip.spr:    mean daily precipitation sum March-May in year of breeding (numeric)
+--  mean.precip.sum:    mean daily precipitation sum June-August in year prior to breeding (numeric)
+--  mean.precip.win:    mean daily precipitation sum December-February in year prior to/year of breeding (numeric)
+--  mast.value:         ordinal masting value of annual reproductive output 1-5 (numeric)
+--  nao:                winter nao value December-March in year prior to/year of breeding (numeric)
+--  num.cold.ECEs:      number of cold extreme climatic events* in year prior to/year of breeding (numeric)
+--  num.hot.ECEs:       number of hot extreme climatic events* in year prior to/year of breeding (numeric)
+--  mean.clutch.size:   mean clutch size of breeding pairs in previous year's breeding season (numeric)
+
+
+## Sharing/Access information
+
+Data was derived from the following sources:
+ - ""bred_dem_variables"": derived from European populations of great tits, requested and accessed through SPI-Birds [https://spibirds.org/en].
+ - ""locs"": derived from European populations of great tits, requested and accessed through SPI-Birds [https://spibirds.org/en].
+ - ""pred_variables"": temperature and precipitation data derived from the E-OBS dataset version 27.0e ( https://doi.org/10.1029/2017JD028200); masting data from MASTREE+ (a long-term continental-scale dataset of masting time series up to 2017; https://doi.org/10.1111/gcb.16130); annual winter North Atlantic Oscillation (NAO) index value from The Climate Data Guide (https://doi.org/10.1126/science.269.5224.676; https://doi.org/10.1002/2013EO130001); and mean clutch size derived from European populations of great tits, requested and accessed through SPI-Birds [https://spibirds.org/en].",No,"R is required to run ""Continent-wide drivers of spatial synchrony in breeding demographic structure across wild great tit populations.R""; the script was created and run using version 4.2.2. Annotations are provided throughout the script.",Yes,Yes,Yes,Letter,No
+ELE-00605-2023,https://doi.org/10.1111/ele.14297,2023,27/01/2026 14:28:41; 11/03/2026 07:27:38,Edward Ivimey-Cook; Christoph Scherber,NA,,Yes,Very breif description of the code files.; Comments using hash signs are given in the code,NA,Yes,NA,Letter,No
+ELE-00622-2023,https://doi.org/10.1111/ele.14294,2023,21/01/2026 22:04:42; 03/03/2026 03:35:32,Kari Norman; Owen Forbes,No,,No,,Yes,Yes,Yes,Letter,No
+ELE-00627-2024,https://doi.org/10.1111/ele.14512,2024,02/02/2026 15:03:23; 06/02/2026 13:38:40,Jerome Gippet; Tamara Hartke,Yes,"Explanation of rows and columns of the dataset.; Meaning of variable (column) names and possible levels within most variables, including codes/abbreviations",Yes,"R CODE for creating Figure 1 in the manuscript:
+CGS Fig1_supplement.R
+Requires: cgs_data.csv (can be obtained online at figshare doi: 10.6084/m9.figshare.25033916)
+
+R CODE for Bayesian statistical analysis of demographic rates with full time variation:
+CGS vital rate Bayesian_supplement.R
+Requires: cgs_data.csv that can be found online at figshare doi: 10.6084/m9.figshare.25033916
+Also requires installation of the JAGS software (or other software for the BUGS language) and a package that connects R to JAGS (such as jagsUI). The comments in the code describe what each section of code performs. The results are to be saved in a file named cgsBayesvital.Rdata, which are then used in a later file described in this README file for tLTRE. Also benefits from the gplot R package that is used to create plots for manuscript figure 2.
+
+R CODE for transient life table response experiment analysis (tLTRE):
+CGS tLTRE_supplement.R
+Requires: cgs_data.csv (can be obtained online at figshare doi: 10.6084/m9.figshare.25033916), cgsBayesvital.Rdata (the latter can be attained by implementing CGS vital rate Bayesian_supplement.R, see above)
+The comments in the code describe what each section of code performs. Also benefits from several R packages that are specified in the code, which are used primarily to create plots for manuscript figures 4, 5, 6. 
+
+R CODE for Bayesian statistical analysis of demographic rates with period-specific variation:
+CGS vital rate Bayesian period_supplement.R
+Requires: cgs_data.csv (can be obtained online at figshare doi: 10.6084/m9.figshare.25033916).
+Also requires installation of the JAGS software (or other software for the BUGS language) and a package that connects R to JAGS (such as jagsUI). The comments in the code describe what each section of code performs. The results are to be saved in a file named cgsBayesperiod.Rdata, which are then used in the next file described in this README document for LTRE. 
+
+
+R CODE for asymptotic life table response experiment analysis (LTRE):
+CGS LTRE_supplement.R
+Requires: cgsBayesperiod.Rdata (can be attained by implementing CGS vital rate Bayesian period_supplement.R)
+The comments in the code describe what each section of code performs. Also benefits from several R packages that are specified in the code, which are used primarily to create plots for manuscript figure 3.; List of analysis files with description of data necessary to run them and dependencies between the analysis scripts. Version numbers of R and R packages are missing, but some system requirements (JAGS) are mentioned explicitly.",Yes,Yes,Yes,Letter,Yes
+ELE-00636-2023,https://doi.org/10.1111/ele.14303,2023,06/02/2026 17:57:48; 17/02/2026 07:12:23,Tamara Hartke; Alfredo Sanchez-Tojar,Yes,"each data file has a sheet named ""metadata"" which more or less describes what each of the variables (column names) means, usually including units but not describing coding or categories/possible levels; Each .xlsx file contains a tab with variable descriptions",No,,Yes,Yes,Yes,Letter,No
+ELE-00644-2023,https://doi.org/10.1111/ele.14309,2023,18/01/2026 10:39:35; 11/02/2026 06:05:42,Sylvain Schmitt; Owen Forbes,Yes,https://datadryad.org/downloads/file_stream/2982181; Excellent documentation of datasets and variable definitions per file in README,Yes,https://datadryad.org/downloads/file_stream/2982181; Detailed instructions in README,Yes,Yes,Yes,Letter,No
+ELE-00645-2022,https://doi.org/10.1111/ele.14189,2022,18/01/2026 02:14:04; 01/02/2026 10:42:15,Tad Dallas; Camille Piponiot,No,,NA,,Yes,No,No,Letter,No
+ELE-00668-2023,https://doi.org/10.1111/ele.14305,2023,18/01/2026 01:36:47; 27/01/2026 13:46:07,Tad Dallas; Edward Ivimey-Cook,No,,No,"5 zip folders for each figure, with some text in description about files contained within. Copied below. 
+
+
+
+1. The zip file ""Figure 1.zip"" includes a large empirical dataset (""Empirical_food_chain_data.csv"") of changes in food chain length (FCL) in response to ecosystem size, resource productivity and disturbance respectively. Files ""S_LRR.csv"", ""R_LRR.csv"" and ""D_LRR.csv"" are the data of log response ratios (LRRs); Files ""S.csv"", ""R.csv"" and ""D.csv"" are linear regression coefficients for FCL responses to individual driver (S-ecosystem size, R-Resource productivity, and D-disturbance). Files ""R+S.csv"", ""D+R.csv"" and ""D+S.csv"" are the additive effects of each pair of environmental factors (S, R & D). Files ""DXR.csv"", ""DXS.csv"" and ""RXS.csv"" are the interactive effects of each pair of environmental factors (S, R & D). Please run the code ""Figure1.R"" directly to obtain Figure 1 in the main text.
+
+2. The zip file ""Figure 2.zip"" includes calling functions ""Draw.m"", ""equation.m"" and ""equation1.m"", so please just run ""Figure2.m"" directly to obtain Figure 2 in the main text. ""food web.mat"" is the matrix of food web displayed as ""Foodweb.jpg"". The image ""Lakesystem.jpg"" is the illustration of lake ecosystem. 
+
+3. The zip file ""Figure 3.zip"" includes calling functions ""Draw.m"", ""equation.m"" and ""equation1.m"", so please just run ""Figure3.m"" directly to get Figure 3 in the main text. ""food web.mat"" is the matrix of initial food web. ""Foodweb.jpg"" are the food web structures at different environmental gradients.
+
+4. The zip file ""Figure 4.zip"" includes calling functions ""integration.m"", ""Simulation_DisturbanceLarge.m"", ""Simulation_DisturbanceSmall.m"", ""Simulation_ECsizeLarge.m"", ""Simulation_ECsizeSmall.m"", ""Simuluation_ResourceLarge.m"" and ""Simuluation_ResourceSmall.m"", so please just run ""Figure4.m"" directly to get Figure 4 in the main text.
+
+5. The zip file ""Figure 5.zip"" includes the theoretical dataset (""Theoretical_food_chain_data.csv"") of changes in food chain length (FCL) in response to ecosystem size, resource productivity and disturbance respectively. Files ""S_LRR.csv"", ""R_LRR.csv"" and ""D_LRR.csv"" are the data of log response ratios (LRRs); Files ""S.csv"", ""R.csv"" and ""D.csv"" are linear regression coefficients for FCL responses to individual driver (S-ecosystem size, R-Resource productivity, and D-disturbance). Files ""R+S.csv"", ""D+R.csv"" and ""D+S.csv"" are the additive effects of each pair of environmental factors (S, R & D). Files ""DXR.csv"", ""DXS.csv"" and ""RXS.csv"" are the interactive effects of each pair of environmental factors (S, R & D). Please run the code ""Figure5.R"" directly to obtain Figure 5 in the main text.; Order to run no description",Yes,Yes,Yes,Letter,Yes
+ELE-00682-2023,https://doi.org/10.1111/ele.14405,2023,04/02/2026 16:41:47; 07/02/2026 15:59:05,Quentin Petitjean; Morenikeji Deborah Akinlotan,Yes,"Name and short description of variables for each dataset (see README.md); This data dictionary describes six files from a thermal biology study on Drosophila populations across a latitudinal gradient, including raw experimental data on egg-to-adult viability and thermal tolerance measurements (with population identifiers, geographic coordinates, climatic variables, and exposure parameters), a three-year temperature time series for eight study populations, and three pre-fitted statistical models of tolerance landscapes and thermal performance curves to enable replication without extended processing time.",Yes,"Name and short description of each R script used, including which figure it allow to reproduce and the order the scripts should be run (see README.md)",Yes,Yes,Yes,Letter,Yes
+ELE-00705-2023,https://doi.org/10.1111/ele.14362,2023,04/02/2026 17:35:34; 06/02/2026 15:05:52,Quentin Petitjean; Tamara Hartke,No,,Yes,"Data and functions for running the code can be brought into the R environment from relative folder paths once the top folder path is edited to its location on your machine i.e. edit this line on each script: folderpath = ""~/PopulationLinksBlueTitMoths/""",Yes,Yes,Yes,Letter,Yes
+ELE-00719-2022,https://doi.org/10.1111/ele.14191,2022,01/02/2026 04:10:04; 02/03/2026 03:11:06,Camille Piponiot; Owen Forbes,Yes,"The data dictionary is provided in the README file as a paragraph for each table in the repository. The column names and contents (including units) are described. However, it lacks structure and there are many inconsistencies in how the data is described (e.g., it mentions three tables but described four).; Variable definitions provided in README (albeit poorly, and some units are confusing)",No,,Yes,Yes,Yes,Letter,Yes
+ELE-00722-2023,https://doi.org/10.1111/ele.14357,2023,18/01/2026 00:17:31; 27/01/2026 10:09:24,Pietro D'Amelio; Edward Ivimey-Cook,Yes,"detailed description of file content, variable names, etc; Variable description - no units",Yes,"""There are multiple scripts and should be run in the following order set:"" and it proceeds detailing the order and explaining the different steps; Says what the R file does.",Yes,Yes,Yes,Letter,Yes
+ELE-00744-2022,https://doi.org/10.1111/ele.14227,2022,18/01/2026 01:01:36; 02/03/2026 04:33:41,Tad Dallas; Owen Forbes,Yes,Two data dictionaries (traits_legend and data_legend) as csv files.; Detailed data dictionary provided with var definitions,Yes,"Detailed code instructions provided, between README and through text/documentation sections of .Rmd file",Yes,Yes,Yes,Letter,Yes
+ELE-00758-2024,https://doi.org/10.1111/ele.14491,2024,22/01/2026 22:09:05; 05/02/2026 06:04:51,Greg Albery; Owen Forbes,Yes,Description of variables; .xlsx codebook defines variables in both csv datasets,No,,Yes,Yes,Yes,Letter,Yes
+ELE-00772-2023,https://doi.org/10.1111/ele.14320,2023,18/01/2026 10:03:54; 20/01/2026 22:39:42,Sylvain Schmitt; Greg Albery,Yes,List of files and variables,No,"The code is only one script called ""code""",Yes,Yes,Yes,Letter,Yes
+ELE-00781-2024,https://doi.org/10.1111/ele.14555,2024,27/01/2026 09:57:52; 01/02/2026 04:46:44,Edward Ivimey-Cook; Camille Piponiot,Yes,Some description of the variables in each column.,Yes,Says what the code does.,Yes,Yes,Yes,Letter,Yes
+ELE-00787-2023,https://doi.org/10.1111/ele.14346,2023,02/02/2026 21:52:36; 17/02/2026 07:02:22,Jerome Gippet; Alfredo Sanchez-Tojar,Yes,Surperficial description of variables meaning in the different data files. No units or coding.; The README contains a description of each .csv and the variables within.,No,,Yes,Yes,Yes,Letter,No
+ELE-00819-2023,https://doi.org/10.1111/ele.14363,2023,02/02/2026 14:33:13; 04/02/2026 00:04:02,Matt Grainger; Nicholas Moran,NA,Simulation study,No,,NA,Yes,NA,Letter,Yes
+ELE-00844-2024,https://doi.org/10.1111/ele.70084,2024,03/02/2026 12:41:24; 14/02/2026 08:33:24,Erola Fenollosa; Alfredo Sanchez-Tojar,Yes,"Description of the data and file structure
+Files and variables
+File: Critical_temperature_for_MN-NY_dataset.csv
+Description: Mean and SD for critical freezing temperatures and climate variables for each species    
+
+Variables
+species: Latin binomial
+Dataset: plants grown in NY or MN greenhouses
+critical_temp_25: critical freezing temperature at which 25% of cells have lysed
+critical_temp_50: critical freezing temperature at which 50% of cells have lysed
+Section: Section or major lineage within the genus -> Cerris, Lobatae, Quercus, Virentes
+LP: Leaf phenology -> Evergreen or Deciduous
+min_min_temp: mean minimum temperature, averaged across the distribution for each species
+sd_min_temp: SD of the minimum temperature, across the distribution for each species
+se_min_temp: SE of the minimum temperature, across the distribution for each species
+mean_bio6c: bioclim variable 6, which is the mean minimum temperature of the coldest month, averaged across the distribution for each species
+sd_bio6c: SD of bioclim variable 6 across the distribution for each species
+se_bio6c: SE of bioclim variable 6 across the distribution for each species
+File: Species_section_phenology.csv
+Description: Phylogenetic section each species belongs to
+
+Variables
+species: Latin binomial
+Section: Section or major lineage within the genus -> Cerris, Lobatae, Quercus, Virentes
+LP: Leaf phenology -> Evergreen or Deciduous
+File: MN_NY_Index_of_injury_mean_se_climatic_variables.csv
+Description: Mean, SD, and SE for the Index of injury after freezing for each species and the greenhouse location
+
+Variables
+species: Latin binomial
+Location: plants grown in NY or MN greenhouses -> NY or MN
+IJ_mean: mean index of injury after freezing at -15 degrees C for each species
+log_IJ_mean: log (base 10) of the index of injury after freezing at -15 degrees C, calculated from the mean of each species
+IJ_sd: SD of the index of injury after freezing at -15 degrees C for each species
+IJ_se: SE of the index of injury after freezing at -15 degrees C for each species
+mean_min_temp: mean minimum temperature of the coldest month, averaged across the distribution for each species
+min_min_temp: minimum temperature, averaged across the distribution for each species
+log_min_min_temp: log (base 10) of the minimum temperature for each species
+sd_min_temp: SD of the minimum temperature, across the distribution for each species
+se_min_temp: SE of the minimum temperature, across the distribution for each species   
+mean_bio6c: bioclim variable 6, which is the mean minimum temperature of the coldest month, averaged across the distribution for each species
+sd_bio6c: SD of bioclim variable 6 across the distribution for each species
+se_bio6c: SE of bioclim variable 6 across the distribution for each species
+File: RGR_cylinder_cold_all_data.csv
+Description: relative growth rate and other growth related variables for all species in tropical and temperate treatments
+
+Variables
+species: specific epithet
+ID: Individual plant identification number or code
+zone: greenhouse room in which plants were grown – climatic regimes in zones were set to simulate tropical (zones 3,4,5) or temperate (zones 1,2,6) growth environments
+d0: stem basal diameter at time zero (start of growth; first measurement) in mm
+d1: stem basal diameter at time one (end of growing season; second measurement) in mm
+h0: stem height at time zero (start of growth; first measurement) in cm
+h1: stem height at time one (end of growing season; second measurement) in cm
+t0: time 0 (in units of days)
+t1: time 1 (in units of days)
+v0: calculated cylindrical plant volume at time 0 in units of cm^3   
+v1: calculated cylindrical plant volume at time 1 in units of cm^3
+biom0: estimated dry plant biomass at time 0 in units of g
+biom1: estimated dry plant biomass at time 1 in units of g
+rgr_cyl: relative growth rate calculated based on the cylindrical volume of the plant in units of cm3 per cm3 per day
+rgr_biom: relative growth rate calculated based on the estimated biomass in units of g per g per day
+rgr_h: relative growth rate calculated based on height in units of cm per cm per day
+rgr_d: relative growth rate calculated based on stem basal diameter in units of mm per mm per day
+rgr_av: average of all of the relative growth rate calculations
+File: tree_MN_NY_spp
+Description: Phylogeny of the 48 oak species in the dataset
+
+File: Trait_data_RGR_bio6.csv
+Description: mean trait values, growth related traits, acclimation potential and climate variables
+
+Missing data codes: NA
+
+Variables
+Species: Latin binomial
+Section: Section or major lineage within the genus Cerris, Lobatae, Quercus, Virentes
+Leaf_P: leaf phenology
+Vess_Diam: average vessel diameter
+Wood_Density: stem specific density (g per cm^3)
+Habit: tree or shrub
+Region: Tropical, Temperate or Mediterranean
+critical_temp_25: critical freezing temperature at which 25% of cells have lysed
+critical_temp_50: critical freezing temperature at which 50% of cells have lysed
+IJ: index of injury when stems were frozen at -15 degrees C
+cold: index of injury when stems were frozen at -15 degrees C for plants grown in temperate conditionsindex of injury when stems were frozen at -15 degrees C for plants grown in temperate conditions
+warm: index of injury when stems were frozen at -15 degrees C for plants grown in tropical conditions
+mean_rgr_cold: relative growth rate for plants grown in temperate conditions
+sd_rgr_cold: SD of relative growth rate for plants grown in temperate conditions
+mean_rgr_warm: relative growth rate for plants grown in tropical conditions
+sd_rgr_warm: SD of relative growth rate for plants grown in tropical conditions
+bio6c: bioclim variable 6, which is the mean minimum temperature of the coldest month, averaged across the distribution for each species
+diff_RGR: difference between rgr in temperate and tropical conditions   
+min_min_temp: minimum temperature averaged across the distribution for each species
+acclimation: cold acclimation capacity based on the difference in index of injury in temperate and tropical growth conditions
+File: sp_means_bio6_min_temp_se.csv
+Description: freezing vulnerability and mean minimum temperatures in source locations for each species
+
+Variables
+species: Latin binomial
+cold: mean index of injury at -15 degrees C after growth in temperate treatment
+warm: mean index of injury at -15 degrees C after growth in tropical treatment
+cold_se: standard error of index of injury at -15 degrees C after growth in temperate treatment
+warm_sd: standard deviation of index of injury at -15 degrees C after growth in tropical treatment
+warm_se: standard error of index of injury at -15 degrees C after growth in tropical treatment
+mean_min_temp: mean minimum temperature in source location
+min_min_temp: minimum temperature in source location
+sd_min_temp: standard deviation of minimum temperature in source location
+se_min_temp: standard error of minimum temperature in source location
+mean_bio6c: mean minimum temperature of coldest month
+sd_bio6c: standard deviation of minimum temperature of coldest month
+se_bio6c: standard error of minimum temperature of coldest month
+diff_mean: difference in index of injury between seedlings of the same mother grown in temperate and tropical environments
+diff_sd: standard deviation of difference in index of injury between seedlings of the same mother grown in temperate and tropical environments
+diff_se: standard error of difference in index of injury between seedlings of the same mother grown in temperate and tropical environments
+Section: Section or major lineage within the genus Cerris, Lobatae, Quercus, Virentes
+LP: Leaf phenology, Evergreen or Deciduous
+diff: difference in mean index of injury in temperate and tropical treatment for each species; Each dataset includes a description, and each variable within the datasets is also described. Overall, the documentation appears thorough.",No,,Yes,Yes,Yes,Letter,Yes
+ELE-00846-2022,https://doi.org/10.1111/ele.14313,2022,18/01/2026 10:59:15; 02/02/2026 14:24:05,Sylvain Schmitt; Matt Grainger,Yes,https://datadryad.org/downloads/file_stream/2577749; README in the data describes the parameters and file structure,No,,Yes,Yes,Yes,Letter,Yes
+ELE-00860-2024,https://doi.org/10.1111/ele.14504,2024,18/01/2026 02:20:01; 05/02/2026 11:04:17,Tad Dallas; Arthur Rodrigues,Yes,"Nicely detailed column descriptions for all datasets, including a changelog where the editor recommended removing data that were not used in the analysis.; They describe the variables for each dataset in the README file",NA,,Yes,No,No,Letter,No
+ELE-00869-2022,https://doi.org/10.1111/ele.14233,2022,21/01/2026 00:12:01; 18/02/2026 06:45:41,Chuliang Song; Alfredo Sanchez-Tojar,Yes,"Multiple data sources clearly documented. DOIs and accession numbers provided for each.; In both the Zenodo repository as well as the GitHub repository that contains both the code and some data, the README and Metadata seem quite complete and clear.",Yes,Code repository well documented.; The README in the GitHub repository contains details on the files from the repository and how to run them.,Yes,Yes,Yes,Letter,Yes
+ELE-00880-2023,https://doi.org/10.1111/ele.14372,2023,20/01/2026 18:21:11; 21/01/2026 00:43:13,Kari Norman; Chuliang Song,No,Clear DAS. Both NCBI accession and Figshare DOI provided.,No,Metadata included with Figshare deposit.,Yes,Yes,Yes,Letter,Yes
+ELE-00882-2023,https://doi.org/10.1111/ele.14421,2023,04/02/2026 17:18:16; 07/02/2026 14:41:03,Quentin Petitjean; Morenikeji Deborah Akinlotan,Yes,"Name and short description of variables for each dataset (see README and metadata.pdf file); This data dictionary describes three files: all_data_long_R3.csv contains individual-level measurements of heat coma onset time, mortality, reproductive output, and sterility following temperature exposures of varying duration; alltraits_summary_R3.csv provides treatment-level summaries of survival proportions, fertility, productivity, and coma incidence aggregated by temperature, exposure duration, and sex; TDT_parameters_R3.csv reports thermal death time curve parameters derived from log10(time)-temperature regressions for coma, mortality, and fecundity endpoints, including intercepts, thermal sensitivity coefficients (z), thermal quotients (Q10), and critical thermal maxima at one-hour and four-hour exposures.",Yes,"Name and a short description of each script, including which figure it allow to reproduce and the order the scripts should be run",Yes,Yes,Yes,Letter,Yes
+ELE-00885-2023,https://doi.org/10.1111/ele.14407,2023,21/01/2026 00:14:40; 02/02/2026 10:25:58,Chuliang Song; Matt Grainger,Yes,Single DOI for data and code. Clear repository structure.; metadata saved as a csv file with a column name and explanation of the data in that column,No,README.txt included. cleandataset_metadata.csv provides detailed variable descriptions. Excellent documentation.,Yes,Yes,Yes,Letter,Yes
+ELE-00889-2023,https://doi.org/10.1111/ele.14377,2023,02/02/2026 14:39:07; 16/02/2026 05:35:04,Matt Grainger; Owen Forbes,Yes,README includes description of variables e.g. allele = the identity of each individual's unique gene-dropped allele; Variable definitions provided in README,Yes,Not detailed (enough) but the README includes some information and further to that in each R file there is a comment with details about which data are needed and which population is assessed as well as how long the code takes to run.; Code instructions in README,Yes,Yes,Yes,Letter,Yes
+ELE-00898-2023,https://doi.org/10.1111/ele.14356,2023,02/02/2026 21:41:21; 04/02/2026 00:16:38,Jerome Gippet; Nicholas Moran,Yes,".xlsx file containing variable description (with units and coding) for each datasets; Metadata.xlsx provides a description of each of the variables in the data input and results files, including Name, Type, Levels, Note entries for each variable.",Yes,"README.md file dexcribing the scripts and packages needed.; README.md files gives instruction for each script under ""Code and data files are used as follows.""",Yes,Yes,Yes,Letter,No
+ELE-00902-2024,https://doi.org/10.1111/ele.70102,2024,02/02/2026 22:23:46; 09/02/2026 20:27:28,Jerome Gippet; Quentin Petitjean,Yes,readme.md file with column description with units and coding.; Name and short description of variables for each dataset (see README.md),No,"## Code/software
+
+All analyses were performed usign RStudio (version 4.2.2)",Yes,Yes,Yes,Letter,No
+ELE-00905-2023,https://doi.org/10.1111/ele.14392,2023,18/01/2026 01:29:16; 03/02/2026 12:26:39,Tad Dallas; Erola Fenollosa,No,"Since the data is scattered at multiple portals, no compelling dictionary is provided. NA",No,"The authors list the aim of each script, although they don't provide much detailed information such as which data is used in which step, or explicityl state the order: # Seasonal migration alters energetic trade-off optimization and shapes life history.
+
+This repository contains the R model and analyses code for Pierce AP,
+Yanco SW, & Wunder MB (2023) Seasonal migration alters energetic
+trade-off optimization and shapes life history.
+
+## Repository contents
+
+### Model source code
+
+Source code for the IBM and optimization model is available in the
+[R](/R/) folder.
+
+### Model optimization runs
+
+Code for running the model in parallel as described in the paper is
+available in the [Optimization](/Optimization/) directory.
+
+### Data analysis
+
+Code for data filtering and analysis is available in the
+[Analyses](/Analyses/) directory.
+
+### Supplementary Documentation
+
+Supplementary model documentation is available in the
+[Documentation](/Documentation/) directory.",Yes,Yes,Yes,Letter,Yes
+ELE-00945-2022,https://doi.org/10.1111/ele.14230,2022,02/02/2026 21:02:15; 04/02/2026 14:24:12,Jerome Gippet; Natalie van Dis,NA,Simulation study. The data from simulations is provided as .R files that are too voluminous to be accessed with Rstudio. I could not access them.,No,Each script starts with a short description of what the script does and if applicable what other script files it uses as input,NA,Yes,NA,Letter,Yes
+ELE-00949-2023,https://doi.org/10.1111/ele.14380,2023,25/01/2026 21:41:55; 18/02/2026 14:49:50,Diana Bowler; Alfredo Sanchez-Tojar,Yes,"yes, the columns of data files are explained; The README contains a description of each file and of all variables within each dataset.",Yes,The README contains a clear description of what each script is.,Yes,Yes,Yes,Letter,No
+ELE-00951-2023,https://doi.org/10.1111/ele.14408,2023,18/01/2026 19:40:48; 12/02/2026 02:15:21,Pietro D'Amelio; Chuliang Song,Yes,Summary of the project content and column explanation; Clear DOI. Single zip file containing all materials,No,"## R and Mathematica scripts for ""Intransitivity in plant-soil feedbacks is rare but is associated with multispecies coexistence""
+
+This respository contains code accompanying the manuscript ""Intransitivity in plant-soil feedbacks is rare but is associated with multispecies coexistence"" by Pajares-Murgó et al. 
+
+The file *data.csv* contains the data obtained in the experiment of PSF. The dataset is divided by columns: Tray indicates each 15-cell plastic tray, ISO (individual soil sources) indicates the soil beneath 6 adult individuals of each species, ISE (individual seed sources) indicates the seeds collected from 5 adult individual of each species, CANOPY_soil and RECRUIT indicate the plant species, and success is the binomial variable that indicates the the proportion of experimental cells with soil of species j containing a seedling of species i at the end of the experiment. 
+
+The file *recruitment_density.csv* contains the data on the recruitment of plant species observed in the field. The data set is divided by columns: CANOPY and RECRUIT indicate the plant species, Fij indicates the frequency of recruitment between pairs of species, Eij indicates the efficiency of recruitment between pairs of species (estimated as the number of saplings of species i recruiting under species j divided by the cover of the canopy and recruit species), cover_can indicates the cover of canopy species and cover_rec indicates the cover of recruit species. 
+
+The files *1. Testing for species-specific PSFs*, *2. Field crossvalidation*, *Pairwise-level feedback* and *Community-level feedback* contain an implementation of the models described in the Main Text, suitable for numerical integration, along with other useful functions for generating figures and analysis in the Main Text and figures and tables in the Supplementary Information.  
+
+
+Please email mpajares@ujaen.es or jmalcan@ujaen.es with any questions.",Yes,Yes,Yes,Letter,No
+ELE-00953-2024,https://doi.org/10.1111/ele.70088,2024,24/01/2026 11:22:14; 04/02/2026 17:02:00,Diana Bowler; Quentin Petitjean,Yes,"there is some description of the data but they do not systematically go through each file, explaining all units. Its sufficient but could be better.; Name, short description of variables and specific license for each dataset when needed (see README.md); the source of the raw (open) data used to produce processed data (raster files).",Yes,no separate README but the script is pretty well anotated.; a brief description of the aim of the code and packages used are reported in the data repository (see README.md) and the .Rmd file located in the code repo contains short descriptions of each steps,Yes,Yes,Yes,Letter,Yes
+ELE-00964-2022,https://doi.org/10.1111/ele.14293,2022,18/01/2026 10:11:17; 20/01/2026 22:46:50,Sylvain Schmitt; Greg Albery,NA,Simulation study,Yes,README: https://github.com/JJelleLv/FoodWebFiveFundamentalWays/blob/main/README.md; Readme describing the code,NA,Yes,NA,Letter,Yes
+ELE-00982-2024,https://doi.org/10.1111/ele.70111,2024,28/01/2026 08:45:33; 09/02/2026 19:49:01,Diana Bowler; Quentin Petitjean,Yes,there is a description of all columns in the data file in the README; Name and short description of variables for each dataset (see README.md),Yes,"simple descriptions of each script and code is annotated. Its a simple paper.; Name and a short description of each script, including which figure it allow to reproduce",Yes,Yes,Yes,Letter,Yes
+ELE-00988-2022,https://doi.org/10.1111/ele.14168,2022,01/02/2026 05:53:11; 03/02/2026 16:12:44,Camille Piponiot; Erola Fenollosa,No,,Yes,The authors provided a flowchart as an image (.png) that connects the different R scripts to the data origins. It is very clear.,Yes,Yes,Yes,Letter,No
+ELE-01005-2022,https://doi.org/10.1111/ele.14205,2022,20/01/2026 17:07:52; 05/02/2026 07:58:02,Greg Albery; Morenikeji Deborah Akinlotan,NA,,No,,No,Yes,No,Letter,No
+ELE-01007-2024,https://doi.org/10.1111/ele.70057,2024,04/02/2026 01:08:10; 02/03/2026 05:17:08,Nicholas Moran; Owen Forbes,Yes,Read me.docx provides a description of each of the columns in the rawdata.csv file.; Data dictionary in README,Yes,"Read me.docx provides a description of each script and what it does, but they are not specifically running instructions. There is also a sentence at the start of each .qmd file describing what the code does generally, but not really specific instructions.; Code instructions in README",Yes,Yes,Yes,Letter,No
+ELE-01020-2023,https://doi.org/10.1111/ele.14341,2023,18/01/2026 03:39:06; 06/02/2026 17:42:00; 23/02/2026 10:53:56,Pietro D'Amelio; Tamara Hartke; Alfredo Sanchez-Tojar,Yes,columns description; Lists the variable names in the data file and a sparse description of the variables. Potential categories or levels are sometimes but not always included.; The README contains a detailed description of each of the variables included in the final dataset.,No,,Yes,Yes,Yes,Letter,No
+ELE-01033-2023,https://doi.org/10.1111/ele.14418,2023,03/02/2026 14:20:19; 06/02/2026 16:12:02,Erola Fenollosa; Tamara Hartke,No,"A dictionary per se is not provided, since the variables are not described, but there is a general description of the files and what they generally contain ""This files are the necessary files to compute all the models and plots that are included in the paper called ""Rarity mediates the species-specific response to protection of tropical reef fishes"".
+
+env_filt.Rdata; hab_filt.Rdata; fine_habitat.Rdata & socio_filt.Rdata contain all environmental, habitat and socioeconomic covariates per survey ID.
+
+sites_info.Rdata; sites_correct.Rdata; NEOLI_Graham2014.csv; info.Rdata, & Site_Env_Socio_MPA_metadata_AllenAtlas_JB.csv contain all information about the surveys.
+
+fish.Rdata; fish_data.Rdata, & traits.Rdata contain all information about fish occurrences, abundances, biomass and their traits.""",No,"In Github, a description is provided, not specifically about the R scripts, but the general descriptions of the folder is found: ""Hello ! This is the repository that contains all the material needed to reproduce the analyses of the paper called ""Rarity mediates species-specific responses of tropical reef fishes to protection"".
+
+Here are what the different folders contain:
+
+""raw_data"": the raw datasets to start with
+""data"": the tidy version of the raw data, clean and ready to use
+""R"": this folder contains the R scripts containings the functions that will be called in ""analyses""
+""analyses"": this folder contains the scripts that source the scripts in ""R""
+""outputs"": this folder contains the .Rdata files produced by the analyses
+""plots"": this folder contains the plots produced by the analyses
+""removed_species"": this folder contains the removed species at different steps of the analysis""",Yes,Yes,Yes,Letter,Yes
+ELE-01043-2023,https://doi.org/10.1111/ele.14426,2023,21/01/2026 00:08:35; 01/02/2026 04:52:42,Chuliang Song; Camille Piponiot,NA,,No,,No,Yes,No,Letter,Yes
+ELE-01054-2022,https://doi.org/10.1111/ele.14242,2022,04/02/2026 14:24:28; 03/03/2026 10:26:42,Natalie van Dis; Christoph Scherber,Yes,"in the data folder an additional README file describes each column in each data file, but description of variable units is missing; There is a rudimentary description, but files are missing",No,"The file “main.m” can simulated food webs dynamics (details see our study), and the other files are the defined functions included in the file “main.m”.",Yes,Yes,Yes,Letter,Yes
+ELE-01064-2024,https://doi.org/10.1111/ele.70093,2024,27/01/2026 14:40:15; 09/02/2026 20:39:00,Edward Ivimey-Cook; Quentin Petitjean,No,,No,,Yes,Yes,Yes,Letter,No
+ELE-01065-2023,https://doi.org/10.1111/ele.14413,2023,06/02/2026 14:21:05; 12/02/2026 02:18:39,Diana Bowler; Chuliang Song,NA,,No,,NA,Yes,NA,Letter,No
+ELE-01069-2022,https://doi.org/10.1111/ele.14234,2022,21/01/2026 01:16:49; 06/02/2026 14:38:42,Chuliang Song; Diana Bowler,No,there is a user guide for the database on the external website,Yes,readme.md exists; very minimal  -but there is a brief readme that explains the order of the files and what they do.,Yes,Yes,Yes,Letter,No
+ELE-01084-2023,https://doi.org/10.1111/ele.14374,2023,18/01/2026 02:28:27; 09/02/2026 20:06:01,Tad Dallas; Quentin Petitjean,Yes,"There is a data dictionary in Coral1_README_metadata.xlsx, but only for coral2.csv, which is some intermediate data product using the tabs in this Coral1_README_metadata.xlsx file.; Name and short description of variables for the main dataset (see Coral1_README_metadata.xlsx). Other datasets are pivot table and are not fully described.",No,There is no proper code book but a .Rmd file with inline coments,Yes,Yes,Yes,Letter,No
+ELE-01096-2022,https://doi.org/10.1111/ele.14186,2022,02/02/2026 21:33:12; 03/02/2026 15:58:57,Jerome Gippet; Erola Fenollosa,Yes,"Multiple .pdf files seem linked to understanding the data, but it is quite difficult to know which file is informing about what...; Full description of all datasets is included as PDFs, including all variables names, conditions, assumptions.",Yes,"The authors provide a brief description of the script content. I have observed that in the readMe files that describe the data (PDFs) there are also chunks of code on how to treat the variables.
+""
+#PROCEED v6.2
+#Basic database handling and examples
+#This script assumes you have basic knowledge of coding in R and uses RStudio delineations
+
+#Code written by Lucas D. Gorné and reviewed by Kiyoko Gotanda
+#Last updated May 28, 2024
+
+#Content----
+# 1) Basic handling, computing Darwins, Haldanes and related metrics
+# 2) Figure 6 example (Gorné et al. 2024, Ecology, data-paper)
+# 3) Code to link TimeSeriesDB to related values in RatesDB, compute ""time_years"", ""time_generations"", and imput ""uts_ID""
+""",Yes,Yes,Yes,Letter,No
+ELE-01098-2023,https://doi.org/10.1111/ele.14373,2023,22/01/2026 22:17:04; 06/02/2026 12:28:21,Greg Albery; Natalie van Dis,No,,No,,Yes,Yes,Yes,Letter,Yes
+ELE-01109-2024,https://doi.org/10.1111/ele.70082,2024,21/01/2026 16:54:30; 27/01/2026 10:29:21,Kari Norman; Edward Ivimey-Cook,Yes,"Description of the variables included in each dataset, documented in the README.; Description of data no units.",Yes,"Description of each script in the order they should be run and what they produce:
+
+Run all the scripts in order, to get all analyses and results in this paper. 
+
+    Script_0_package_install_load.R: 
+        Installs and loads the necessary R packages required for all subsequent scripts.
+        This R project
+
+    Script_1_Extract_from_Table_S2.R
+        Extracts information from:
+            Table_S2.csv (located in /Rawdata/)    Data_4_Aphid_sequences.fas
+        Generates 10 files for further analyses:
+            Aphid relatedness distance:
+              Aphid_phylogenetic_relatedness_16species.csv
+              Aphid_phylogenetic_relatedness_22species.csv
+              Aphid_phylogenetic_relatedness_31species.csv
+            Hamiltonella - Aphid Matrices:
+              Hamiltonella_Aphid_matrix_16species.csv
+              Hamiltonella_Aphid_matrix_22species.csv
+              Hamiltonella_Aphid_matrix_31species.csv
+            Parasitoid - Aphid Matrices:
+              Para_Aphid_matrix_16species.csv
+              Para_Aphid_matrix_22species.csv
+            Plant - Aphid Matrices:
+              Plant_Aphid_matrix_16species.csv
+              Plant_Aphid_matrix_31species.csv
+
+
+    Script_2_BarPlot_Fig1.R: 
+        Generates Fig. 1 using: 
+            Data_11_Parasitoid_genus_aphid_22_species_Fig.1.csv  Data_12_Plant_genus_aphid_31_species_Fig.1.csv
+        The bar order in Fig. 1 is arranged by proportion, which is not directly supported in the ggplot2 package in R. Therefore, we need manually reordered if using the first plot code; or, manually colour it using the second plot code. 
+
+
+    Script_3_MMRR_analysis.R
+        Uses 10 distance/distribution matrices of Parasitoid, Plant, Hamiltonella, and Aphid relationships to compute matrix correlations with the MMRR (Multiple Matrix Regression with Randomization) model.
+
+
+    Script_4_Species_linkage_Fig2_FigS4.R
+        Uses 7 distribution matrices of Parasitoid, Plant, and Hamiltonella relationships with Aphids (excluding Aphid genetic distance matrices) to generate the species linkage diagrams for Fig. 2 and Fig. S4, For aesthetic purposes, unconnected sample points have been moved.
+
+
+    Script_5_MMRR_Fig3_FigS5.R
+        Plots the MMRR correlations using the 10 distance/distribution matrices for Parasitoid, Plant, Hamiltonella, and Aphid relationships (Fig. 3 & Fig. S5). 
+
+    Script_6_parasitoid_specialization_Fig4.R
+        Computes specialization levels using the H2 Index for:
+            Parasitoid-Aphid
+            Aphid-Hamiltonella
+            Parasitoid-Hamiltonella relationships 
+        Generates Figure 4.
+
+    Script_7_Ecologicial_indices&plots_Table1_FigS3.R
+        Uses 7 distribution matrices of Parasitoid, Plant, and Hamiltonella relationships with Aphids (excluding Aphid genetic distance matrices) to:
+            Calculate ecological indices (Richness, Shannon Index, Simpson Index).
+            Use linear models to analyze the relationships between Parasitoid/Plant-Aphid and Aphid-Hamiltonella communities.   
+        Outputs results for Table 1 and Figure S3.
+
+
+    Script_8_Bubble_plot_FigS2.R
+        This script using 
+            Hamiltonella_Aphid_matrix_31species.csv 
+        and two phylogeny trees 
+            Data_8_Aphid_species_phylogeny.txt & 
+            Data_9_Hamiltonella_phylogeny.txt
+        To create a Cophylogeny tree of Hamiltonella strains and aphid species that we identified in this study and previously known strains.
+        (Fig. S2)
+
+    Script_9_DADA2_pipeline.R
+        This script is the DADA2 pipeline used to processing the raw COI sequencing data into ASV (Amplicon Sequence Variant) count files. After processing, the ASV files required manual curation to link each ASV with a distinct parasitoid and aphid species name based on BLAST results. In our updated version, we have provided both the raw data (BioProject PRJNA1139364) as well as the manually curated files (Data_1 and Data_2) which includes the ASV species names. All subsequent analyses can be reproduced using the curated datasets (Data_1 and Data_2), ensuring clarity and replicability for users.
+        We have incorporated the SRA Toolkit to streamline the process. This allows users to download raw SRR sequencing files directly and convert them into FASTQ files, which can then be input into the DADA2 pipeline. The pipeline produces two ASV count files, one for each sequencing run.; Description of the code + order in filename",Yes,Yes,Yes,Letter,Yes
+ELE-01110-2022,https://doi.org/10.1111/ele.14224,2022,09/02/2026 20:19:20; 02/03/2026 04:49:14,Quentin Petitjean; Owen Forbes,No,,Yes,Instructions for code steps provided in repo description,Yes,Yes,Yes,Letter,Yes
+ELE-01115-2024,https://doi.org/10.1111/ele.70081,2024,18/01/2026 01:48:41; 18/01/2026 19:53:11,Tad Dallas; Pietro D'Amelio,Yes,"README contains high-level description of files AND each column of data (with units defined and relevant details given); Description of data and file structure, variables content and package versions",No,,Yes,Yes,Yes,Letter,Yes
+ELE-01118-2022,https://doi.org/10.1111/ele.14195,2022,18/01/2026 01:15:42; 02/02/2026 21:19:00,Pietro D'Amelio; Jerome Gippet,No,,Yes,"Scripts should be run in the following order:; In the associated github repo: 
+
+""Scripts should be run in the following order:
+
+1_NMRS_data_cleaning: taking out unused columns, and scaling lat/lon and easting/northing to 10km scale at the bottom left hand corner of hectad and remove Isle of Man records. Returns: NMRS_hectad_cleaned
+
+2_hectad_recording_levels: using NMRS_hectad_cleaned created in script 1, class each hectad as recorded, well-recorded or heavily recorded depending on regional species richness. Returns list of hectads with corresponding recording level for each time period (1975-1991 and 2012-2016): Hectad_recording_levels_1975_1991_2012_2016
+
+3_elevation: Extract elevation data, change to 10km resolution and merge with NMRS_hectad_cleaned. Returns NMRS_hectad_elevation.
+
+4_climate: Extract annual mean temperature and total precipitation data for each time period from the MetOffice CP18 dataset. Change to 10km resolution and match with hectads from NMRS_hectad_elevation. Returns NMRS_hectad_elevation_climate.
+
+5_cool_adapted_moths: calculate each species' 75th temperature percetile between 1975-1991 to determine which species are 'cool-adapted'. Using species selected as 'cool-adapted', filter NMRS_hectad_elevation_climate by those 76 species. Returns NMRS_cool_moths_final
+
+6_Range_margin_shift_NMRS: Using NMRS_cool_moths_final, calculate trailing edge shift in elevation and latitude between two time periods for well recorded and heavily recorded hectads
+
+7_Multidimensional_shift_NMRS: Using NMRS_cool_moths_final, calculate direction and distance of centroid shift of each species between two time periods and species shift based on historic climate envelope
+
+8_Local_extinction_NMRS: Using NMRS_cool_moths_final, run GLMMs with local extinction as response and climate variables as explanatory variables. Plot results as heatmap.""",Yes,Yes,Yes,Letter,Yes
+ELE-01119-2022,https://doi.org/10.1111/ele.14226,2022,18/01/2026 10:32:53; 30/01/2026 01:58:36,Sylvain Schmitt; Nicholas Moran,Yes,https://github.com/mingpapilio/Codes_Social_Conqeust/blob/main/Comparative_Analysis/README.txt; The README.md file with data and code files described the columns/variables in the .csv files and their units. The .nex file is also described but not in as much detail.,Yes,"https://github.com/mingpapilio/Codes_Social_Conqeust/blob/main/Simulations/README.md; In the case of GNU compiler, the commands are:
+
+```
+g++ -std=c++11 Code_S1_CollectiveActionSimulation.cpp -O2 -o ca.out
+g++ -std=c++11 Code_S2_ResourceDefenseSimulation.cpp -O2 -o rd.out
+```
+
+### Part 2.1: generating inputs
+Run the command below to produce the input files and folders:
+```
+python3 Code_S3_input_generator_social_evolution.py
+python3 Code_S4_input_generator_env_change.py
+```
+
+### Part 2.2: file structure and naming rules
+The output of these python codes are structured as:
+```
+├── data
+│   ├── input_file_list_{scenario}_{out_type}_{sociality_type}.txt
+│   ├── output_file_list_{scenario}_{out_type}_{sociality_type}.txt
+│   ├── social_evolution
+│   │   ├── ca
+│   │   ├── rd
+│   │   ├── ns
+│   ├── env_change
+│   │   ├── ca
+│   │   ├── rd
+│   │   ├── ns
+```
+where the two text files are lists of input and output filenames. The subfolders contain inputs files for different types of simulation: __social_evolution__ is used for modelling various resource availability and variability; __env_change__ is used for modelling the cases of climate change. Within each subfolder, there are three sub-subfolders: ca, rd, and ns. They stand for collective action, resource defense, and non-social, respectively. The simulation inputs and outputs are located in these folders (at this step you would only have the input files because simulations haven't been executed). 
+
+Regarding the brackets in the input/output_file_list, __scenario__ specifies the type of simulation: __ec__ for env_change, __se__ for social evolution. __out_type__ specifies the type of output: __pfs__ for population final state (i.e., the last time step), __ts__ for the full time series. __sociality_type__ specifies the type of sociality: __ca__ for collective action, __rd__ for resource defense, and __ns__ for non-social.
+
+Lastly, the naming rules of input/output files are as following:
+```
+{sociality_type}{file_type}_{out_type}_{res_mean}{res_half_var_range}{res_mean_offset}{res_half_var_range_offset}.txt
+```
+where __sociality_type__ and __out_type__ are identical to the description in input/output file list. __file_type__ specifies whether the file is an input or output in a single letter: __i__ or __o__. Next, __res_mean__ specifies the average available resource and __res_half_var_range__ specifies the resource variability, both are in the form of two-digit numbers. The final bit of the file name, __res_mean_offset__ and __res_half_var_range_offset__, specifies the degree of climate change and are only used for __env_change__ simulations. If any of them are __xx__, it means unspecified, which is usually the case when it is a variable in the simulations. In an example file name, __cai_pfs_0701m0p1.txt__, the name would mean the file is an input file for collective action simulation with climate change; with average resource of 7, half range of resource variability (uniform distribution) of 1, average offset (degree of deviation, or amount of decrease in mean) of 0, and variability offset (degree of deviation, or amount of increase in var) of 1.
+
+### Part 3: executing simulations
+Run the command below to start all simulations:
+```
+python3 Code_S5_subprocess_social_conquest.py
+```
+Option of simulation types and sociality types can be modified in the code file. Note that the __out_type__ between Code_S5 and Code_S3/Code_S4 need to be identical otherwise there will be no matching input file for executing simulations.
+
+### Part 4: processing simulated data and plotting
+There are two plotting codes, one for social evolution simulations, __S6__, and the other for climate change simulations, __S7__. Each jupyter notebook contains code for processing simulated raw data and making figures.",Yes,Yes,Yes,Letter,No
+ELE-01124-2023,https://doi.org/10.1111/ele.14425,2023,27/01/2026 14:12:42; 15/02/2026 07:00:53,Edward Ivimey-Cook; Alfredo Sanchez-Tojar,Yes,Descriptino of columns with units.; The METADATA file contains a detailed description of each file and each variable.,Yes,"README describing the RMd file; The code is also provided as a webpage deployment at https://cardaips.github.io/PaNDiv_competition_networks, which comes with step-by-step descriptions",Yes,Yes,Yes,Letter,Yes
+ELE-01130-2024,https://doi.org/10.1111/ele.70101,2024,18/01/2026 00:48:34; 05/02/2026 07:33:14,Pietro D'Amelio; Morenikeji Deborah Akinlotan,No,"This metadata describes three datasets: LocationsWithIRG.csv contains used and available GPS locations for each population with extracted instantaneous rate of green-up values for fitting resource selection functions, including individual and population identifiers, migration start and end dates, spring dates when 50% of pixels reached peak instantaneous rate of green-up, and IRG values at each location. SpringDates-JJUNE22v.RDS provides Julian days when 5%, 50%, and 95% of pixels reached peak instantaneous rate of green-up for each population and year, calculated from MODIS satellite data from 2000-2020. Data4BRN.csv contains data for fitting behavioural reaction norm models, with each row representing an animal-year during spring migration, including spring day metrics, migration timing, and random slopes for selection of instantaneous rate of green-up from individual conditional linear regression with associated standard errors.",Yes,Basic description of the scripts content,Yes,Yes,Yes,Letter,Yes
+ELE-01136-2023,https://doi.org/10.1111/ele.14415,2023,28/01/2026 09:04:24; 03/03/2026 13:35:09,Diana Bowler; Christoph Scherber,Yes,there is an xlsx spreadsheet with the metadata on each column and units; It is supplied as an Excel file (XLSX),Yes,Very good instructions are given inside the code,Yes,Yes,Yes,Letter,Yes
+ELE-01151-2022,https://doi.org/10.1111/ele.14211,2022,02/02/2026 20:33:14; 18/02/2026 14:19:57,Jerome Gippet; Alfredo Sanchez-Tojar,Yes,"List of columns with short descriptions and unit, for each data file; Provided in the README associated with the Zenodo repository, as well as in files named metadata in the other two respositories.",No,,Yes,Yes,Yes,Letter,Yes
+ELE-01157-2022,https://doi.org/10.1111/ele.14217,2022,18/01/2026 01:47:28; 07/02/2026 21:03:14,Pietro D'Amelio; Morenikeji Deborah Akinlotan,No,There is an html explaining how to reproduce the research,Yes,"There is an html explaining how to reproduce the research; The authors produced a HTML file with instructions on how to reproduce the research and manuscript. The instructions describe how to reproduce the study using the microxanox R package, project code, and associated data. Users must install the correct package version, obtain the code repository, and either run computationally intensive simulations or download pre-generated data. Provided scripts then allow reproduction of analyses, figures, supplementary materials, and visualisations from the published research.",Yes,Yes,Yes,Letter,No
+ELE-01169-2024,https://doi.org/10.1111/ele.70074,2024,20/01/2026 18:09:17; 03/02/2026 23:11:25,Kari Norman; Nicholas Moran,Yes,"Variables for both datasets are described in the README.; README.md description of the contents of each file, and specific descriptions of each of the variables. Units of variables (e.g., salinity) are not clearly identifiable from the data dictionary or excel files.",No,,Yes,Yes,Yes,Letter,Yes
+ELE-01176-2022,https://doi.org/10.1111/ele.14196,2022,23/02/2026 07:07:52; 11/03/2026 07:34:19,Alfredo Sanchez-Tojar; Christoph Scherber,No,,No,Some instructions given using comment characters in the R script,Yes,Yes,Yes,Letter,No
+ELE-01180-2022,https://doi.org/10.1111/ele.14171,2022,03/02/2026 16:46:45; 11/02/2026 05:52:34,Erola Fenollosa; Owen Forbes,Yes,Description of example outputs and the description of each column.; NA - cannot find documentation of data / variable names,Yes,"There is a good description of how to run the code (the order of the scripts), as well as information regarding the conditions when these analysis were performed (R version, platform, matrix products, etc.).; Very short/limited description of order in which to run scripts, and broadly what output each produces. Commenting within scripts is limited / not detailed.",Yes,Yes,Yes,Letter,No
+ELE-01194-2022,https://doi.org/10.1111/ele.14204,2022,03/02/2026 16:21:48; 02/03/2026 03:25:51,Natalie van Dis; Owen Forbes,No,,No,,Yes,Yes,Yes,Letter,Yes
+ELE-01213-2022,https://doi.org/10.1111/ele.14283,2022,27/01/2026 14:32:41; 05/02/2026 10:43:57,Edward Ivimey-Cook; Arthur Rodrigues,Yes,Description of variables + units; They describe clearly each variable in each dataset in a README file,No,,Yes,Yes,Yes,Letter,No
+ELE-01226-2022,https://doi.org/10.1111/ele.14269,2022,18/01/2026 20:28:42; 06/02/2026 17:23:49,Pietro D'Amelio; Tamara Hartke,Yes,description of each file and their content,Yes,Description of the scope of each code and the output,Yes,Yes,Yes,Letter,Yes
+ELE-01239-2023,https://doi.org/10.1111/ele.14404,2023,22/01/2026 22:24:58; 17/02/2026 07:25:14,Greg Albery; Alfredo Sanchez-Tojar,No,Brief description of the data,NA,Same file as the data citionary. Details how the code and data intersect,Yes,No,No,Letter,No
+ELE-01244-2024,https://doi.org/10.1111/ele.70078,2024,18/01/2026 10:21:42; 07/02/2026 13:23:43,Sylvain Schmitt; Morenikeji Deborah Akinlotan,Yes,"https://zenodo.org/records/14632524/files/READ_ME.txt?download=1; This data dictionary describes datasets and R scripts for analysing trait-matching in global avian frugivory networks comprising 6883 plant-bird interactions across 59 communities. The data files include morphological traits (beak width, fruit diameter, lipid content), phylogenetic correlation matrices for birds and plants, environmental variables (latitude, insularity, biogeographical classification), and binary interaction matrices. The R scripts were used to perform Bayesian joint-species distribution modelling to quantify trait-matching strength, assess biogeographical variation in trait-matching parameters, simulate community-level complementarity and irreplaceability metrics, and validate normalized degree as a proxy for species abundance through in silico experiments.",Yes,https://zenodo.org/records/14632524/files/READ_ME.txt?download=1,Yes,Yes,Yes,Letter,Yes
+ELE-01329-2024,https://doi.org/10.1111/ele.70080,2024,01/02/2026 18:06:49; 04/02/2026 18:03:55,Matt Grainger; Quentin Petitjean,No,,No,,Yes,Yes,Yes,Letter,Yes
+ELE-01331-2024,https://doi.org/10.1111/ele.70128,2024,18/01/2026 01:30:32; 01/02/2026 05:05:45; 15/02/2026 06:23:04,Pietro D'Amelio; Camille Piponiot; Alfredo Sanchez-Tojar,Yes,general data description and column description; The README contains a description for each of the variables in the main dataset used for the analysis.,Yes,"The main script containing relevant code is titled “Analysis.R”. Each figure is generated with a respective script titled with the figure number. Run the “Analysis.R” script prior to generating figures in other scripts.; The instructions are minimal; however, the README does specify the main script and the scripts used to generate the figures. Although limited, I considered this sufficient to code it as yes.",Yes,Yes,Yes,Letter,Yes
