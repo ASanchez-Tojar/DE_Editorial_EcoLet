@@ -25,19 +25,33 @@ The repository consists of an R project with 1 script, 1 dataset and 1 figure ge
 ## Information about folders and files within:
 
 ## Data dictionary
+
 Manuscript_ID_global: Unique identifier assigned to each manuscript in the dataset.
+
 Manuscript_DOI: Digital Object Identifier (DOI) link for the published manuscript.
+
 Year_of_submission: Year in which the manuscript was submitted to the journal.
+
 Timestamp_conc: Date and time when the manuscript's data and code materials were assessed. Multiple timestamps indicate multiple assessment records.
+
 Participant_name_conc: Names of the individuals involved in the assessment or review of the manuscript's data and code materials.
+
 Data_dictionary_presence: Indicates whether a data dictionary or equivalent documentation describing dataset variables is available (Yes/No).
+
 Data_dictionary_comments_conc: Qualitative comments describing the presence, content, completeness, and quality of the data dictionary or equivalent metadata documentation.
+
 Code_instructions_presence: Indicates whether instructions explaining the code, scripts, dependencies, or workflow are available (Yes/No).
+
 Code_instructions_comments_conc: Qualitative comments describing the content, clarity, completeness, and accessibility of the code instructions.
+
 Data_sharing: Indicates whether the manuscript's underlying data are shared (Yes/No).
+
 Code_sharing: Indicates whether the code associated with the manuscript is shared (Yes/No).
+
 Data_and_code_sharing: Indicates whether both the underlying data and associated code are shared (Yes/No).
+
 Manuscript_Type: Type or category of manuscript (i.e., Letter for all cases).
+
 Data_Editor: Indicates whether a data editor was involved in the reviewing of the manuscript (Yes/No).
 
 ## Software and {Packages} used
