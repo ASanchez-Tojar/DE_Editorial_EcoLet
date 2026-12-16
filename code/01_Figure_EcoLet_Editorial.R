@@ -136,7 +136,7 @@ results_clean$variable <- results_clean$variable %>%
     Data_sharing = "Data sharing",
     Code_sharing = "Code sharing",
     Data_and_code_sharing =
-      "Data AND Code sharing\n(reproducibility)",
+      "Data AND Code sharing\n(reproducibility potential)",
     README_presence = "README present",
     Data_dictionary_presence =
       "Data dictionary\npresence",
@@ -150,7 +150,7 @@ outcome_order <- results_clean$variable %>%
     Data_sharing = "Data sharing",
     Code_sharing = "Code sharing",
     Data_and_code_sharing =
-      "Code AND data sharing\n(reproducibility)",
+      "Code AND data sharing\n(reproducibility potential)",
     README_presence = "README present",
     Data_dictionary_presence =
       "Data dictionary present",
