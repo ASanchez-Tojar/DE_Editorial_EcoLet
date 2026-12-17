@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25288491.svg)](https://doi.org/10.5281/zenodo.25288491)
+
 # Short title: Data Editors at Ecology Letters
 ## Title: Lessons from seven years of data editing and code review at Ecology Letters
 **Contributors:** Owen Forbes, Pietro D’Amelio, Erola Fenollosa, Matthew J. Grainger, Tamara R. Hartke, Edward R. Ivimey-Cook, Kari E. Norman, Quentin Petitjean, Camille Piponiot, Arthur Vinicius Rodrigues, Natalie E. van Dis, Morenikeji Deborah Akinlotan, Gregory F. Albery, Diana E. Bowler, Tad Dallas, Jerome M. W. Gippet, Kosmas Hench, Nicholas P. Moran, Christoph Scherber, Sylvain Schmitt, Chuliang Song, Alfredo Sánchez-Tójar
